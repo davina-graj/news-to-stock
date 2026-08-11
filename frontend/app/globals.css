@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0f1c24;
+  --fog: #e8eef1;
+  --tide: #1a6b6b;
+  --copper: #c47a3a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  background: #e8eef1;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes draw-line {
+  from {
+    opacity: 0.2;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.55s ease-out both;
+}
+
+.animate-hero-brand {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-hero-copy {
+  animation: fade-up 0.7s ease-out 0.12s both;
+}
+
+.animate-hero-form {
+  animation: fade-up 0.75s ease-out 0.22s both;
+}
+
+::selection {
+  background: rgba(26, 107, 107, 0.25);
+}
+
+/* Brief highlight when a legend click scrolls to a glossary entry. */
+.glossary-flash {
+  background-color: rgba(26, 107, 107, 0.14);
+  box-shadow: 0 0 0 2px rgba(26, 107, 107, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-fade-up,
+  .animate-hero-brand,
+  .animate-hero-copy,
+  .animate-hero-form {
+    animation: none;
+  }
+}

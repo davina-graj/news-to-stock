@@ -1,0 +1,46 @@
+import { needsLiveRefetch } from "@/lib/freshnessCheck";
+
+export type SeriesPoint = {
+  date: string;
+  pctChange: number;
+  close: number;
+};
+
+export type TickerSeries = {
+  symbol: string;
+  name: string;
+  kind: "stock" | "etf";
+  reason: string;
+  prices: SeriesPoint[];
+  latestClose: number | null;
+  periodPctChange: number | null;
+};
+
+export async function fetchLivePrices(input: {
+  tickers: string[];
+  range: string;
+}): Promise<{ data: { symbol: string; prices: SeriesPoint[] }[]; fetched_live: boolean }> {
+  const base = process.env.PRICE_API_URL?.replace(/\/$/, "");
+  if (!base) {
+    throw new Error("PRICE_API_URL is not set for live refetch");
+  }
+
+  const res = await fetch(`${base}/prices`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      tickers: input.tickers,
+      range: input.range === "1yr" ? "1y" : input.range,
+    }),
+    cache: "no-store",
+  });
+
+  if (!res.ok) {
+    const detail = await res.text();
+    throw new Error(`Live price API failed (${res.status}): ${detail}`);
+  }
+
+  return res.json();
+}
+
+export { needsLiveRefetch };

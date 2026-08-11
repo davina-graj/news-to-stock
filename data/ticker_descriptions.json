@@ -1,0 +1,1330 @@
+{
+  "version": 1,
+  "note": "Append-only library. Never delete entries: a ticker dropped from the universe today may return after a future index or category refresh. Expense ratios are point-in-time and should be re-verified periodically. ETF entries intentionally avoid naming holdings, which change over time.",
+  "last_updated": "2026-08-10",
+  "tickers": {
+    "SPY": {
+      "symbol": "SPY",
+      "kind": "etf",
+      "oneLiner": "The original S&P 500 tracker and most-traded ETF in the world.",
+      "detail": "SPY tracks the S&P 500, the standard benchmark for US large-cap equities across all eleven GICS sectors. It is structured as a unit investment trust, an older legal wrapper that cannot reinvest dividends internally or lend securities, which creates a small performance drag versus newer competitors. Its expense ratio of roughly 0.09% is higher than rival S&P 500 funds, but unmatched liquidity and razor-thin bid-ask spreads make it the default vehicle for short-term trading and options.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IVV": {
+      "symbol": "IVV",
+      "kind": "etf",
+      "oneLiner": "Low-cost S&P 500 tracker built for long-term holders.",
+      "detail": "IVV tracks the same S&P 500 index as SPY but uses the modern open-end fund structure, allowing internal dividend reinvestment and securities lending. Those mechanics plus an expense ratio near 0.03% make it meaningfully cheaper to hold over multi-year periods. It is one of the largest ETFs by assets and trades with ample liquidity, though slightly less than SPY.",
+      "expenseRatio": "0.03%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VOO": {
+      "symbol": "VOO",
+      "kind": "etf",
+      "oneLiner": "Vanguard's S&P 500 fund, a core buy-and-hold holding.",
+      "detail": "VOO provides exposure to the S&P 500 at an expense ratio around 0.03%, making it one of the cheapest ways to own US large-cap equities. It is a share class of a larger Vanguard mutual fund, a structure that has historically improved tax efficiency. The fund is a common core portfolio building block rather than a trading instrument.",
+      "expenseRatio": "0.03%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VTI": {
+      "symbol": "VTI",
+      "kind": "etf",
+      "oneLiner": "Total US stock market in one fund, large-cap through micro-cap.",
+      "detail": "VTI tracks a total-market index covering essentially every investable US public company, so it includes mid-, small-, and micro-caps that the S&P 500 omits. Because the index is capitalization-weighted, large-caps still dominate returns and the fund behaves similarly to an S&P 500 tracker most years. Its expense ratio sits near 0.03%.",
+      "expenseRatio": "0.03%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "kind": "etf",
+      "oneLiner": "The Nasdaq-100: large-cap growth, heavily tilted toward technology.",
+      "detail": "QQQ tracks the Nasdaq-100, the largest non-financial companies listed on the Nasdaq exchange, which produces a heavy technology and communication-services concentration. That tilt makes it more volatile than a broad market fund and highly sensitive to interest rates and growth sentiment. Its expense ratio is about 0.20%, high for an index fund, sustained by its popularity as a trading and options vehicle.",
+      "expenseRatio": "0.20%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IWM": {
+      "symbol": "IWM",
+      "kind": "etf",
+      "oneLiner": "US small-cap benchmark, a common gauge of domestic risk appetite.",
+      "detail": "IWM tracks the Russell 2000 index of US small-capitalization companies. Small-caps are more domestically focused and more credit-sensitive than large-caps, so the fund often moves on interest rates and US economic data rather than global news. Its expense ratio is roughly 0.19%.",
+      "expenseRatio": "0.19%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "DIA": {
+      "symbol": "DIA",
+      "kind": "etf",
+      "oneLiner": "The Dow Jones Industrial Average, weighted by share price.",
+      "detail": "DIA tracks the 30-stock Dow Jones Industrial Average, a narrow index of established US blue-chip companies. Uniquely, it is price-weighted rather than market-cap weighted, so a company's share price rather than its size determines its influence. Its expense ratio is around 0.16%.",
+      "expenseRatio": "0.16%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "MDY": {
+      "symbol": "MDY",
+      "kind": "etf",
+      "oneLiner": "US mid-cap stocks, the segment between large- and small-cap.",
+      "detail": "MDY tracks the S&P MidCap 400, covering companies too large for small-cap indexes but outside the S&P 500. Mid-caps historically blend small-cap growth potential with more established business models. Its expense ratio is about 0.24%.",
+      "expenseRatio": "0.24%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLK": {
+      "symbol": "XLK",
+      "kind": "etf",
+      "oneLiner": "S&P 500 information technology sector, cap-weighted and concentrated.",
+      "detail": "XLK holds the information technology companies within the S&P 500, spanning software, hardware, and semiconductors. Because it is capitalization-weighted within a sector already dominated by a few megacaps, the top holdings carry unusually large weights. Its expense ratio is roughly 0.08%, typical of the Select Sector SPDR family.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VGT": {
+      "symbol": "VGT",
+      "kind": "etf",
+      "oneLiner": "Broad US technology sector including mid- and small-caps.",
+      "detail": "VGT covers the US information technology sector using a broader index than the S&P 500-restricted sector funds, so it holds several hundred companies including smaller names. This wider net gives slightly more diversification than a large-cap-only technology fund. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SMH": {
+      "symbol": "SMH",
+      "kind": "etf",
+      "oneLiner": "Concentrated bet on the global semiconductor industry.",
+      "detail": "SMH holds a compact portfolio of the largest semiconductor and semiconductor-equipment companies, including non-US firms listed in the United States. The chip sector is famously cyclical, tied to capital-expenditure cycles, inventory corrections, and more recently AI datacenter demand. Its expense ratio is about 0.35% and the concentrated construction makes it notably volatile.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "kind": "etf",
+      "oneLiner": "US-listed semiconductor index fund, a peer to SMH.",
+      "detail": "SOXX tracks an index of US-listed semiconductor companies covering chip designers, manufacturers, and equipment suppliers. It differs from other chip funds mainly in index methodology and weighting caps, which can produce meaningful performance gaps in years when a single company dominates. Its expense ratio is roughly 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IGV": {
+      "symbol": "IGV",
+      "kind": "etf",
+      "oneLiner": "North American software and services companies.",
+      "detail": "IGV focuses on the software segment of technology, excluding hardware and semiconductors. Software businesses typically carry recurring subscription revenue and high gross margins, so the fund is sensitive to enterprise IT spending and valuation multiples. Its expense ratio is around 0.41%.",
+      "expenseRatio": "0.41%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "WCLD": {
+      "symbol": "WCLD",
+      "kind": "etf",
+      "oneLiner": "Emerging cloud and software-as-a-service companies, equally weighted.",
+      "detail": "WCLD targets cloud-computing businesses that derive a majority of revenue from subscription software, screened for revenue growth. Its roughly equal weighting gives smaller, faster-growing names far more influence than a cap-weighted fund would. That construction makes it a high-beta, rate-sensitive holding with an expense ratio near 0.45%.",
+      "expenseRatio": "0.45%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "HACK": {
+      "symbol": "HACK",
+      "kind": "etf",
+      "oneLiner": "Cybersecurity hardware, software, and services providers.",
+      "detail": "HACK holds companies whose revenue comes from protecting networks, endpoints, and data. Demand in this industry is driven less by the economic cycle than by breach events and regulatory requirements, which can make it defensive relative to broader technology. Its expense ratio is about 0.60%.",
+      "expenseRatio": "0.60%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "CIBR": {
+      "symbol": "CIBR",
+      "kind": "etf",
+      "oneLiner": "Cybersecurity fund with a broader industry definition than HACK.",
+      "detail": "CIBR covers cybersecurity firms alongside adjacent networking and defense-technology businesses. The wider definition means it can behave slightly differently from pure-play security funds during sector rotations. Its expense ratio is roughly 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "BOTZ": {
+      "symbol": "BOTZ",
+      "kind": "etf",
+      "oneLiner": "Global robotics and industrial automation companies.",
+      "detail": "BOTZ invests in firms developing industrial robotics, automation equipment, and enabling components, with substantial exposure to Japanese and European manufacturers. It sits at the intersection of industrials and technology, so it reacts to factory capital spending as well as tech sentiment. Its expense ratio is about 0.68%.",
+      "expenseRatio": "0.68%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IRBO": {
+      "symbol": "IRBO",
+      "kind": "etf",
+      "oneLiner": "Equal-weighted global robotics and artificial intelligence exposure.",
+      "detail": "IRBO holds a broad, roughly equal-weighted basket of robotics and AI-related companies across developed and emerging markets. Equal weighting dilutes megacap influence and raises exposure to smaller international names. Its expense ratio is near 0.47%, cheaper than most thematic peers.",
+      "expenseRatio": "0.47%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "AIQ": {
+      "symbol": "AIQ",
+      "kind": "etf",
+      "oneLiner": "Companies developing or heavily deploying artificial intelligence.",
+      "detail": "AIQ targets the artificial intelligence theme broadly, spanning model developers, infrastructure providers, and large platforms applying AI at scale. Because many AI leaders are megacap technology firms, the fund often correlates closely with broad tech indexes. Its expense ratio is roughly 0.68%.",
+      "expenseRatio": "0.68%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ROBO": {
+      "symbol": "ROBO",
+      "kind": "etf",
+      "oneLiner": "Global robotics and automation, weighted toward smaller specialists.",
+      "detail": "ROBO uses a tiered weighting scheme that favors companies deriving a large share of revenue from robotics and automation, rather than diversified conglomerates. This produces heavier small- and mid-cap and international exposure than cap-weighted alternatives. Its expense ratio is about 0.95%, among the highest in the category.",
+      "expenseRatio": "0.95%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLV": {
+      "symbol": "XLV",
+      "kind": "etf",
+      "oneLiner": "S&P 500 health care sector, from pharma to insurers.",
+      "detail": "XLV holds S&P 500 health care companies spanning pharmaceuticals, biotechnology, medical devices, managed care, and life-science tools. The sector is traditionally defensive because medical demand persists through recessions, though it carries meaningful policy and drug-pricing risk. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VHT": {
+      "symbol": "VHT",
+      "kind": "etf",
+      "oneLiner": "Broad US health care sector including smaller companies.",
+      "detail": "VHT covers the US health care sector using a wider index than S&P 500-limited funds, holding several hundred names down into small-cap territory. The extra breadth adds early-stage biotech exposure that large-cap sector funds lack. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IBB": {
+      "symbol": "IBB",
+      "kind": "etf",
+      "oneLiner": "Large-cap-tilted biotechnology index fund.",
+      "detail": "IBB tracks a biotechnology index concentrated in the larger, often commercial-stage companies in the industry. Biotech returns are driven by clinical trial outcomes, regulatory decisions, and acquisition activity rather than the economic cycle. Its expense ratio is about 0.45%.",
+      "expenseRatio": "0.45%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XBI": {
+      "symbol": "XBI",
+      "kind": "etf",
+      "oneLiner": "Equal-weighted biotech, dominated by small clinical-stage firms.",
+      "detail": "XBI weights its biotechnology holdings roughly equally, which gives small and pre-revenue companies the same influence as established ones. That construction makes it far more volatile than cap-weighted biotech funds and highly sensitive to interest rates and funding conditions. Its expense ratio is around 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IHI": {
+      "symbol": "IHI",
+      "kind": "etf",
+      "oneLiner": "US medical devices and equipment manufacturers.",
+      "detail": "IHI focuses on medical device makers, a segment tied to surgical procedure volumes and hospital capital budgets rather than drug pipelines. It typically shows steadier revenue than biotech but faces reimbursement and regulatory pressure. Its expense ratio is roughly 0.40%.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PJP": {
+      "symbol": "PJP",
+      "kind": "etf",
+      "oneLiner": "Pharmaceutical companies selected by fundamental screens.",
+      "detail": "PJP holds pharmaceutical firms chosen through a rules-based model that weighs fundamentals rather than pure market capitalization. Pharma revenue depends on patent life, pipeline replacement, and pricing policy. Its expense ratio is about 0.57%.",
+      "expenseRatio": "0.57%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ARKG": {
+      "symbol": "ARKG",
+      "kind": "etf",
+      "oneLiner": "Actively managed genomics and biotechnology innovation fund.",
+      "detail": "ARKG is actively managed around the genomic revolution theme, including gene editing, molecular diagnostics, and computational biology. Active management and a concentrated small- and mid-cap portfolio produce very high volatility and large tracking differences from biotech indexes. Its expense ratio is roughly 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "kind": "etf",
+      "oneLiner": "S&P 500 financials: banks, insurers, and capital markets.",
+      "detail": "XLF holds the financial companies in the S&P 500, covering diversified banks, insurance, asset management, and exchanges. The sector benefits from wider net interest margins when rates rise but suffers from credit losses in downturns. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VFH": {
+      "symbol": "VFH",
+      "kind": "etf",
+      "oneLiner": "Broad US financial sector including regional and smaller firms.",
+      "detail": "VFH covers the US financials sector with a wider index than S&P 500-limited funds, adding many mid- and small-cap banks and insurers. That breadth increases sensitivity to regional banking conditions. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "KRE": {
+      "symbol": "KRE",
+      "kind": "etf",
+      "oneLiner": "US regional banks, equally weighted and rate-sensitive.",
+      "detail": "KRE holds regional banking companies with roughly equal weights, so smaller institutions carry as much influence as large ones. Regional banks are highly exposed to deposit costs, commercial real estate lending, and the shape of the yield curve, which makes the fund a common proxy for banking-system stress. Its expense ratio is about 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "KBE": {
+      "symbol": "KBE",
+      "kind": "etf",
+      "oneLiner": "Broad US banking industry, including thrifts and money centers.",
+      "detail": "KBE covers the banking industry more broadly than a regional-only fund, mixing large money-center institutions with smaller thrifts and mortgage lenders. Like other bank funds it is driven by interest rates, credit quality, and regulatory capital rules. Its expense ratio is roughly 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IAI": {
+      "symbol": "IAI",
+      "kind": "etf",
+      "oneLiner": "Broker-dealers, exchanges, and capital-markets infrastructure.",
+      "detail": "IAI holds investment banks, securities exchanges, asset managers, and financial data providers rather than deposit-taking banks. Its revenue drivers are trading volumes, deal activity, and market levels instead of net interest margin. Its expense ratio is about 0.40%.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "FINX": {
+      "symbol": "FINX",
+      "kind": "etf",
+      "oneLiner": "Global financial-technology companies disrupting traditional finance.",
+      "detail": "FINX targets fintech businesses across payments, digital lending, wealth platforms, and financial software, with meaningful international exposure. These companies often trade on growth expectations rather than book value, behaving more like technology than banking stocks. Its expense ratio is roughly 0.68%.",
+      "expenseRatio": "0.68%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IPAY": {
+      "symbol": "IPAY",
+      "kind": "etf",
+      "oneLiner": "Payment processors, card networks, and transaction infrastructure.",
+      "detail": "IPAY concentrates on the payments value chain, from card networks and merchant acquirers to payment software providers. Revenue tends to scale with consumer transaction volume, giving it partial consumer-spending sensitivity. Its expense ratio is about 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLE": {
+      "symbol": "XLE",
+      "kind": "etf",
+      "oneLiner": "S&P 500 energy sector, dominated by integrated oil majors.",
+      "detail": "XLE holds S&P 500 energy companies spanning integrated majors, exploration and production, refining, and oilfield services. Because it is cap-weighted within a top-heavy sector, a small number of integrated producers drive most of its movement. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VDE": {
+      "symbol": "VDE",
+      "kind": "etf",
+      "oneLiner": "Broad US energy sector including smaller producers.",
+      "detail": "VDE covers the US energy sector with a wider index than S&P 500-limited funds, adding mid- and small-cap producers and service companies. It remains dominated by large integrated firms but offers more names. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XOP": {
+      "symbol": "XOP",
+      "kind": "etf",
+      "oneLiner": "Equal-weighted oil and gas exploration and production companies.",
+      "detail": "XOP holds upstream exploration and production firms at roughly equal weights, excluding the integrated majors that dominate broad energy funds. Pure upstream producers have direct leverage to crude and natural gas prices, so the fund typically moves more violently than XLE. Its expense ratio is about 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "OIH": {
+      "symbol": "OIH",
+      "kind": "etf",
+      "oneLiner": "Oilfield services and drilling equipment providers.",
+      "detail": "OIH holds a concentrated portfolio of companies that provide drilling, completion, and equipment services to oil producers. Its revenue depends on producer capital spending, which lags oil price moves and amplifies cycles in both directions. Its expense ratio is roughly 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "URA": {
+      "symbol": "URA",
+      "kind": "etf",
+      "oneLiner": "Uranium miners and nuclear fuel-cycle companies.",
+      "detail": "URA holds uranium mining companies along with firms involved in nuclear fuel processing and related technologies. The fund is driven by uranium spot and contract prices, reactor construction announcements, and government nuclear policy. Its expense ratio is about 0.69% and its small-cap, single-commodity focus makes it highly volatile.",
+      "expenseRatio": "0.69%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "NLR": {
+      "symbol": "NLR",
+      "kind": "etf",
+      "oneLiner": "Nuclear energy producers and uranium supply chain.",
+      "detail": "NLR blends uranium miners with utilities and industrial firms that build or operate nuclear generation. That utility component makes it less volatile than a pure miner fund while retaining nuclear-policy exposure. Its expense ratio is roughly 0.61%.",
+      "expenseRatio": "0.61%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ICLN": {
+      "symbol": "ICLN",
+      "kind": "etf",
+      "oneLiner": "Global clean energy producers and equipment makers.",
+      "detail": "ICLN holds companies generating power from renewable sources alongside manufacturers of clean-energy equipment, with heavy non-US exposure. Performance is closely tied to interest rates, since renewable projects are capital-intensive and financed with long-dated debt, as well as to subsidy and tax-credit policy. Its expense ratio is about 0.41%.",
+      "expenseRatio": "0.41%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLU": {
+      "symbol": "XLU",
+      "kind": "etf",
+      "oneLiner": "S&P 500 utilities: regulated electric, gas, and water providers.",
+      "detail": "XLU holds S&P 500 utility companies, mostly regulated electric providers whose returns are set through rate cases with state commissions. The sector is defensive and dividend-heavy, and it trades partly as a bond substitute, weakening when long-term yields rise. Datacenter electricity demand has more recently added a growth dimension. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VPU": {
+      "symbol": "VPU",
+      "kind": "etf",
+      "oneLiner": "Broad US utilities sector including smaller regulated providers.",
+      "detail": "VPU covers the US utilities sector with a wider index than S&P 500-limited funds, adding mid- and small-cap electric, gas, and water utilities. Its behavior closely tracks other utility funds given the sector's homogeneity. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PUI": {
+      "symbol": "PUI",
+      "kind": "etf",
+      "oneLiner": "US utilities selected by a fundamental, rules-based model.",
+      "detail": "PUI selects and weights utility companies using quantitative factors such as valuation and momentum rather than market capitalization alone. This can tilt it away from the largest utilities that dominate cap-weighted peers. Its expense ratio is about 0.60%.",
+      "expenseRatio": "0.60%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "CGW": {
+      "symbol": "CGW",
+      "kind": "etf",
+      "oneLiner": "Global water utilities and water infrastructure companies.",
+      "detail": "CGW holds companies worldwide involved in water distribution, treatment, and related infrastructure equipment. Water demand is inelastic and heavily regulated, giving the fund utility-like defensiveness with an infrastructure growth angle. Its expense ratio is roughly 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "FIW": {
+      "symbol": "FIW",
+      "kind": "etf",
+      "oneLiner": "US water industry, tilted toward equipment and services.",
+      "detail": "FIW holds US-listed companies in the water value chain, with a heavier weighting to industrial equipment, filtration, and engineering firms than to pure regulated utilities. That industrial tilt gives it more cyclical sensitivity than a utility-dominated water fund. Its expense ratio is about 0.53%.",
+      "expenseRatio": "0.53%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PHO": {
+      "symbol": "PHO",
+      "kind": "etf",
+      "oneLiner": "US water infrastructure, treatment, and technology companies.",
+      "detail": "PHO focuses on US firms that create products to conserve and purify water for homes, businesses, and industry. Its exposure leans toward industrials and technology rather than regulated utilities, so municipal and industrial capital spending drives results. Its expense ratio is roughly 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "AQWA": {
+      "symbol": "AQWA",
+      "kind": "etf",
+      "oneLiner": "Global clean water technology and scarcity solutions.",
+      "detail": "AQWA targets companies addressing water scarcity through treatment technology, desalination, efficiency, and distribution infrastructure. It is a small, narrowly focused thematic fund, so liquidity is thinner than mainstream water ETFs. Its expense ratio is around 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLI": {
+      "symbol": "XLI",
+      "kind": "etf",
+      "oneLiner": "S&P 500 industrials: machinery, aerospace, transport, and services.",
+      "detail": "XLI holds S&P 500 industrial companies spanning capital goods, aerospace and defense, transportation, and commercial services. The sector is economically cyclical and often used as a read on manufacturing activity and infrastructure spending. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VIS": {
+      "symbol": "VIS",
+      "kind": "etf",
+      "oneLiner": "Broad US industrials sector including smaller manufacturers.",
+      "detail": "VIS covers US industrials with a wider index than S&P 500-limited funds, adding mid- and small-cap machinery, transport, and services companies. The extra breadth increases sensitivity to domestic manufacturing cycles. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ITA": {
+      "symbol": "ITA",
+      "kind": "etf",
+      "oneLiner": "US aerospace and defense manufacturers and suppliers.",
+      "detail": "ITA holds US companies producing military aircraft, defense systems, and commercial aerospace components. Defense revenue is driven by government budgets and geopolitical events rather than consumer demand, while the commercial aerospace portion follows airline capital spending. Its expense ratio is about 0.40%.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XAR": {
+      "symbol": "XAR",
+      "kind": "etf",
+      "oneLiner": "Equal-weighted US aerospace and defense companies.",
+      "detail": "XAR covers the same industry as other defense funds but weights holdings roughly equally, giving smaller suppliers far more influence than in cap-weighted alternatives. This tends to increase volatility and reduce the dominance of the largest primes. Its expense ratio is roughly 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IYT": {
+      "symbol": "IYT",
+      "kind": "etf",
+      "oneLiner": "US transportation: railroads, truckers, airlines, and logistics.",
+      "detail": "IYT holds US transportation companies across rail, trucking, air freight, delivery, and passenger airlines. Transport volumes are a classic leading indicator of economic activity, and the fund is sensitive to fuel costs and freight rates. Its expense ratio is about 0.40%.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PAVE": {
+      "symbol": "PAVE",
+      "kind": "etf",
+      "oneLiner": "US infrastructure development: construction, materials, and equipment.",
+      "detail": "PAVE holds companies expected to benefit from US infrastructure investment, including construction and engineering firms, building materials producers, and heavy equipment makers. It requires substantial domestic revenue, making it a fairly direct play on federal and state spending programs. Its expense ratio is roughly 0.47%.",
+      "expenseRatio": "0.47%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IFRA": {
+      "symbol": "IFRA",
+      "kind": "etf",
+      "oneLiner": "US infrastructure owners and builders, equally weighted.",
+      "detail": "IFRA splits its portfolio between infrastructure owners such as utilities and transport operators and the industrials that build and equip them. Roughly equal weighting keeps any single company from dominating. Its expense ratio is about 0.30%, cheaper than most infrastructure peers.",
+      "expenseRatio": "0.30%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLY": {
+      "symbol": "XLY",
+      "kind": "etf",
+      "oneLiner": "S&P 500 consumer discretionary: retail, autos, travel, and leisure.",
+      "detail": "XLY holds S&P 500 consumer discretionary companies, covering non-essential spending from e-commerce and specialty retail to restaurants, hotels, and automobiles. Cap-weighting concentrates the fund heavily in its largest few constituents. It is sensitive to employment, wage growth, and consumer credit conditions, with an expense ratio near 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VCR": {
+      "symbol": "VCR",
+      "kind": "etf",
+      "oneLiner": "Broad US consumer discretionary sector including smaller retailers.",
+      "detail": "VCR covers US consumer discretionary companies using a wider index than S&P 500-limited funds, adding many mid- and small-cap retailers and leisure businesses. The additional names dilute megacap concentration somewhat. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XRT": {
+      "symbol": "XRT",
+      "kind": "etf",
+      "oneLiner": "Equal-weighted US retailers, a pure read on retail health.",
+      "detail": "XRT holds US retail companies at roughly equal weights, spanning department stores, specialty apparel, automotive retail, and online sellers. Equal weighting means small struggling retailers influence the fund as much as dominant ones, making it a cleaner gauge of industry breadth than cap-weighted alternatives. Its expense ratio is about 0.35%.",
+      "expenseRatio": "0.35%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IBUY": {
+      "symbol": "IBUY",
+      "kind": "etf",
+      "oneLiner": "Online and e-commerce retailers, US and international.",
+      "detail": "IBUY requires constituents to generate a majority of revenue from online sales, capturing marketplaces, direct-to-consumer brands, and travel booking platforms. This screen tilts the fund toward smaller high-growth names rather than diversified megacaps. Its expense ratio is roughly 0.65%.",
+      "expenseRatio": "0.65%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "DRIV": {
+      "symbol": "DRIV",
+      "kind": "etf",
+      "oneLiner": "Electric and autonomous vehicles plus their component suppliers.",
+      "detail": "DRIV spans automakers, battery and semiconductor suppliers, and software firms enabling electric and self-driving vehicles. The mix of established manufacturers and technology suppliers gives it a blend of cyclical and growth characteristics. Its expense ratio is about 0.68%.",
+      "expenseRatio": "0.68%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PEJ": {
+      "symbol": "PEJ",
+      "kind": "etf",
+      "oneLiner": "US leisure and entertainment: dining, travel, and media venues.",
+      "detail": "PEJ holds companies in restaurants, hotels, cruise lines, airlines, and entertainment venues, selected through a rules-based fundamental model. Its revenue base is highly discretionary, making it one of the first areas hit when consumers retrench. Its expense ratio is roughly 0.58%.",
+      "expenseRatio": "0.58%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "AWAY": {
+      "symbol": "AWAY",
+      "kind": "etf",
+      "oneLiner": "Travel technology: booking platforms, ride-hailing, and reservations.",
+      "detail": "AWAY focuses on the technology layer of travel rather than airlines and hotels themselves, holding online booking, ride-sharing, and travel-software companies. This asset-light focus means it responds to travel demand without direct exposure to fuel costs or hotel real estate. Its expense ratio is about 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLP": {
+      "symbol": "XLP",
+      "kind": "etf",
+      "oneLiner": "S&P 500 consumer staples: food, beverages, and household goods.",
+      "detail": "XLP holds S&P 500 consumer staples companies producing food, beverages, tobacco, household products, and personal care items, plus major retailers of those goods. Demand is inelastic, making the sector defensive in downturns but a laggard in strong expansions. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VDC": {
+      "symbol": "VDC",
+      "kind": "etf",
+      "oneLiner": "Broad US consumer staples sector including smaller producers.",
+      "detail": "VDC covers US consumer staples with a wider index than S&P 500-limited funds, adding mid- and small-cap food and household products companies. Its defensive profile closely resembles other staples funds. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PBJ": {
+      "symbol": "PBJ",
+      "kind": "etf",
+      "oneLiner": "Food and beverage companies chosen by fundamental screens.",
+      "detail": "PBJ holds food, beverage, and agricultural products companies selected through a quantitative model rather than pure market capitalization. Its results depend on commodity input costs, pricing power, and shifting consumer preferences. Its expense ratio is about 0.57%.",
+      "expenseRatio": "0.57%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IYK": {
+      "symbol": "IYK",
+      "kind": "etf",
+      "oneLiner": "US consumer goods manufacturers across staples categories.",
+      "detail": "IYK holds US companies producing consumer goods, weighted toward food, beverage, and household products manufacturers rather than retailers. It offers defensive characteristics similar to broad staples funds. Its expense ratio is roughly 0.40%.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLB": {
+      "symbol": "XLB",
+      "kind": "etf",
+      "oneLiner": "S&P 500 materials: chemicals, packaging, metals, and mining.",
+      "detail": "XLB holds S&P 500 materials companies, with chemicals typically the largest component alongside packaging, construction materials, and metals producers. The sector is cyclical and sensitive to commodity prices, industrial demand, and the dollar. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VAW": {
+      "symbol": "VAW",
+      "kind": "etf",
+      "oneLiner": "Broad US materials sector including smaller chemical and mining firms.",
+      "detail": "VAW covers US materials with a wider index than S&P 500-limited funds, adding mid- and small-cap producers. Chemicals remain the dominant industry within the fund. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PICK": {
+      "symbol": "PICK",
+      "kind": "etf",
+      "oneLiner": "Global metals and mining companies, excluding precious metals.",
+      "detail": "PICK holds diversified global miners producing industrial metals such as copper, iron ore, aluminum, and steel inputs, deliberately excluding gold-focused producers. Its performance tracks global industrial demand, particularly construction and manufacturing in large emerging economies. Its expense ratio is about 0.39%.",
+      "expenseRatio": "0.39%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "LIT": {
+      "symbol": "LIT",
+      "kind": "etf",
+      "oneLiner": "Lithium mining and battery manufacturing supply chain.",
+      "detail": "LIT spans the full lithium value chain from raw material extraction and refining through battery cell and pack production. It carries heavy international exposure, particularly to Asian battery manufacturers, and moves with lithium prices and electric vehicle demand. Its expense ratio is roughly 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "COPX": {
+      "symbol": "COPX",
+      "kind": "etf",
+      "oneLiner": "Global copper mining companies.",
+      "detail": "COPX holds copper miners worldwide, offering equity leverage to copper prices rather than direct commodity exposure. Copper is widely watched as an economic bellwether and is structurally tied to electrification and grid investment. Its expense ratio is about 0.65% and the fund is volatile given its single-commodity focus.",
+      "expenseRatio": "0.65%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "REMX": {
+      "symbol": "REMX",
+      "kind": "etf",
+      "oneLiner": "Rare earth and strategic metals producers.",
+      "detail": "REMX holds companies mining and refining rare earth elements and strategic metals used in magnets, batteries, and electronics. Supply is geographically concentrated, so the fund reacts sharply to export controls and trade policy. Its expense ratio is roughly 0.54%.",
+      "expenseRatio": "0.54%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SLX": {
+      "symbol": "SLX",
+      "kind": "etf",
+      "oneLiner": "Global steel producers and iron ore suppliers.",
+      "detail": "SLX holds steel manufacturers and the iron ore miners that feed them, with substantial international exposure. Steel is deeply cyclical and heavily influenced by construction demand, trade tariffs, and Chinese production policy. Its expense ratio is about 0.56%.",
+      "expenseRatio": "0.56%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLRE": {
+      "symbol": "XLRE",
+      "kind": "etf",
+      "oneLiner": "S&P 500 real estate sector, almost entirely REITs.",
+      "detail": "XLRE holds the real estate companies in the S&P 500, predominantly equity REITs across property types including datacenters, towers, industrial, and retail. REITs must distribute most taxable income, producing high dividend yields and notable sensitivity to interest rates. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VNQ": {
+      "symbol": "VNQ",
+      "kind": "etf",
+      "oneLiner": "Broad US REIT market, the standard real estate benchmark.",
+      "detail": "VNQ holds US equity REITs across a wide range of property sectors, extending well below large-cap into mid- and small-cap names. It is among the largest real estate funds and commonly used as the default REIT allocation. Its expense ratio is near 0.13%.",
+      "expenseRatio": "0.13%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IYR": {
+      "symbol": "IYR",
+      "kind": "etf",
+      "oneLiner": "US real estate companies and REITs.",
+      "detail": "IYR provides broad exposure to US real estate, holding equity REITs alongside some real estate management and development firms. Its behavior closely tracks other broad REIT funds, driven by rates, occupancy, and rent growth. Its expense ratio is about 0.39%.",
+      "expenseRatio": "0.39%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SCHH": {
+      "symbol": "SCHH",
+      "kind": "etf",
+      "oneLiner": "Low-cost US REIT index fund.",
+      "detail": "SCHH tracks US equity REITs at one of the lowest expense ratios in the category, around 0.07%. Historically it excluded mortgage REITs, keeping the portfolio focused on property owners rather than debt holders. Cost efficiency makes it a common long-term real estate allocation.",
+      "expenseRatio": "0.07%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "REM": {
+      "symbol": "REM",
+      "kind": "etf",
+      "oneLiner": "Mortgage REITs that own real estate debt, not property.",
+      "detail": "REM holds mortgage REITs, which invest in mortgages and mortgage-backed securities rather than physical buildings. These entities are highly leveraged and profit from the spread between borrowing costs and mortgage yields, making them acutely sensitive to the yield curve and prepayment speeds. Dividend yields are unusually high but less stable, and the expense ratio is roughly 0.48%.",
+      "expenseRatio": "0.48%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "MBB": {
+      "symbol": "MBB",
+      "kind": "etf",
+      "oneLiner": "Agency mortgage-backed securities, a bond fund not a REIT fund.",
+      "detail": "MBB holds residential mortgage-backed securities issued by US government agencies, so credit risk is minimal but prepayment risk is significant. When rates fall, homeowners refinance and the fund's holdings are repaid early, capping upside relative to Treasuries. Its expense ratio is about 0.04%.",
+      "expenseRatio": "0.04%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "XLC": {
+      "symbol": "XLC",
+      "kind": "etf",
+      "oneLiner": "S&P 500 communication services: media, telecom, and platforms.",
+      "detail": "XLC holds S&P 500 communication services companies, a sector created in 2018 that merges traditional telecom with internet platforms, social media, and entertainment. Cap-weighting makes it extremely top-heavy, so a few large platform companies drive most returns. Its expense ratio is roughly 0.08%.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VOX": {
+      "symbol": "VOX",
+      "kind": "etf",
+      "oneLiner": "Broad US communication services including smaller media firms.",
+      "detail": "VOX covers US communication services with a wider index than S&P 500-limited funds, adding mid- and small-cap media and telecom names. It remains concentrated in the sector's largest platforms. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "FCOM": {
+      "symbol": "FCOM",
+      "kind": "etf",
+      "oneLiner": "Low-cost US communication services sector fund.",
+      "detail": "FCOM tracks the US communication services sector at one of the lowest expense ratios available, roughly 0.08%. Its composition resembles other sector funds, dominated by large internet and entertainment platforms alongside telecom carriers. Cost is its main differentiator.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SOCL": {
+      "symbol": "SOCL",
+      "kind": "etf",
+      "oneLiner": "Global social media and networking platforms.",
+      "detail": "SOCL holds social networking and messaging platform companies across the US, Asia, and Europe. Revenue is overwhelmingly advertising-driven, making the fund sensitive to ad spending cycles and platform regulation. Its expense ratio is about 0.65%.",
+      "expenseRatio": "0.65%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "NERD": {
+      "symbol": "NERD",
+      "kind": "etf",
+      "oneLiner": "Video gaming and esports companies worldwide.",
+      "detail": "NERD holds game developers, publishers, esports organizations, and gaming hardware firms, with heavy Asian exposure. Results track game release cycles, in-game monetization trends, and consumer entertainment spending. Its expense ratio is roughly 0.50%.",
+      "expenseRatio": "0.50%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "TAN": {
+      "symbol": "TAN",
+      "kind": "etf",
+      "oneLiner": "Global solar energy value chain, from panels to installers.",
+      "detail": "TAN holds solar companies spanning polysilicon and wafer production, module manufacturing, inverters, and project developers, with major exposure outside the US. It is highly sensitive to interest rates, module pricing, trade tariffs, and subsidy policy, and has historically been one of the most volatile sector funds. Its expense ratio is about 0.67%.",
+      "expenseRatio": "0.67%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "FAN": {
+      "symbol": "FAN",
+      "kind": "etf",
+      "oneLiner": "Global wind energy producers, developers, and turbine makers.",
+      "detail": "FAN holds companies across the wind energy chain, including turbine manufacturers, component suppliers, and utilities generating wind power, weighted heavily toward Europe. Offshore wind economics depend on financing costs and steel prices, making the fund rate- and commodity-sensitive. Its expense ratio is roughly 0.60%.",
+      "expenseRatio": "0.60%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "QCLN": {
+      "symbol": "QCLN",
+      "kind": "etf",
+      "oneLiner": "US-focused clean energy across solar, storage, and vehicles.",
+      "detail": "QCLN holds US-listed clean energy companies spanning renewable generation, advanced batteries, energy storage, and electric vehicles. Its domestic focus makes it a more direct play on US energy policy and tax credits than global clean energy funds. Its expense ratio is about 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PBW": {
+      "symbol": "PBW",
+      "kind": "etf",
+      "oneLiner": "Clean energy innovators, weighted toward small-caps.",
+      "detail": "PBW holds companies in renewable generation and conservation technologies using a roughly equal weighting that emphasizes smaller, often unprofitable firms. That construction has made it substantially more volatile than large-cap-tilted clean energy funds. Its expense ratio is roughly 0.67%.",
+      "expenseRatio": "0.67%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "BATT": {
+      "symbol": "BATT",
+      "kind": "etf",
+      "oneLiner": "Battery technology and the raw materials behind it.",
+      "detail": "BATT combines battery and energy-storage manufacturers with miners producing lithium, cobalt, nickel, and graphite. The materials weighting makes it behave partly like a commodity equity fund rather than a pure technology play. Its expense ratio is about 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IDRV": {
+      "symbol": "IDRV",
+      "kind": "etf",
+      "oneLiner": "Global self-driving and electric vehicle technology companies.",
+      "detail": "IDRV holds automakers plus the semiconductor, sensor, and software suppliers enabling autonomous and electric driving, with broad international exposure. Its blend of legacy manufacturers and technology suppliers moderates volatility relative to pure EV funds. Its expense ratio is roughly 0.47%.",
+      "expenseRatio": "0.47%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "GLD": {
+      "symbol": "GLD",
+      "kind": "etf",
+      "oneLiner": "Physically backed gold bullion trust.",
+      "detail": "GLD holds allocated gold bullion in vaults, so its share price tracks spot gold less expenses rather than mining equities. It is structured as a grantor trust, which means US investors are generally taxed at the collectibles rate on long-term gains rather than the standard capital gains rate. Its expense ratio is about 0.40% and its liquidity is the deepest among gold funds.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IAU": {
+      "symbol": "IAU",
+      "kind": "etf",
+      "oneLiner": "Physically backed gold at a lower cost than GLD.",
+      "detail": "IAU holds physical gold bullion and tracks spot prices in the same manner as other bullion trusts. Its expense ratio of roughly 0.25% makes it cheaper to hold long term, though trading liquidity is somewhat lower. The same collectibles tax treatment applies.",
+      "expenseRatio": "0.25%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SLV": {
+      "symbol": "SLV",
+      "kind": "etf",
+      "oneLiner": "Physically backed silver bullion trust.",
+      "detail": "SLV holds physical silver, which behaves as both a precious metal and an industrial input used in electronics and solar manufacturing. That dual role makes it more volatile than gold and partly tied to manufacturing demand. Its expense ratio is about 0.50%.",
+      "expenseRatio": "0.50%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "USO": {
+      "symbol": "USO",
+      "kind": "etf",
+      "oneLiner": "Crude oil futures fund, not a holder of physical barrels.",
+      "detail": "USO gains oil exposure through futures contracts that must be rolled forward as they expire, so its returns can diverge sharply from spot crude over time. When the futures curve is in contango, rolling costs erode returns, a structural drag on long-term holders. Its expense ratio is roughly 0.60% and it is intended as a short-term trading tool.",
+      "expenseRatio": "0.60%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "UNG": {
+      "symbol": "UNG",
+      "kind": "etf",
+      "oneLiner": "Natural gas futures fund with severe roll decay.",
+      "detail": "UNG holds natural gas futures rather than physical gas, rolling contracts monthly. Natural gas curves are frequently in steep contango, and the resulting roll losses have historically caused large long-term erosion regardless of spot price direction. Its expense ratio is around 1.06% and it is strictly a short-term instrument.",
+      "expenseRatio": "1.06%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "DBA": {
+      "symbol": "DBA",
+      "kind": "etf",
+      "oneLiner": "Diversified agricultural commodity futures.",
+      "detail": "DBA holds futures across grains, softs, and livestock, giving exposure to food commodity prices rather than agribusiness equities. Weather, planting decisions, and export policy drive returns more than the economic cycle. Its expense ratio is roughly 0.93%.",
+      "expenseRatio": "0.93%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "DBC": {
+      "symbol": "DBC",
+      "kind": "etf",
+      "oneLiner": "Broad commodity futures basket across energy, metals, and agriculture.",
+      "detail": "DBC holds a diversified basket of commodity futures with a heavy energy weighting. It is often used as an inflation hedge since commodity prices feed directly into headline inflation. It issues a K-1 tax form rather than a standard 1099, which complicates tax filing, and its expense ratio is about 0.87%.",
+      "expenseRatio": "0.87%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PDBC": {
+      "symbol": "PDBC",
+      "kind": "etf",
+      "oneLiner": "Broad commodity futures without K-1 tax paperwork.",
+      "detail": "PDBC provides diversified commodity futures exposure similar to other broad baskets but is structured to issue a standard 1099 instead of a K-1. It is actively managed to mitigate the roll costs inherent in futures-based strategies. Its expense ratio is roughly 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "GDX": {
+      "symbol": "GDX",
+      "kind": "etf",
+      "oneLiner": "Large and mid-cap gold mining equities.",
+      "detail": "GDX holds gold mining companies, which offer leveraged exposure to gold prices because mining costs are relatively fixed while revenue moves with the metal. That leverage cuts both ways, and miners add operational, jurisdictional, and management risk absent from bullion. Its expense ratio is about 0.51%.",
+      "expenseRatio": "0.51%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "GDXJ": {
+      "symbol": "GDXJ",
+      "kind": "etf",
+      "oneLiner": "Junior and smaller gold miners, higher risk than GDX.",
+      "detail": "GDXJ targets smaller gold mining companies, many at earlier development stages with less production history. The fund amplifies the leverage seen in larger miners, producing outsized moves in both directions. Its expense ratio is roughly 0.52%.",
+      "expenseRatio": "0.52%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "AGG": {
+      "symbol": "AGG",
+      "kind": "etf",
+      "oneLiner": "Core US investment-grade bond market benchmark.",
+      "detail": "AGG tracks the broad US investment-grade bond market, combining Treasuries, agency mortgage-backed securities, and corporate bonds. Its intermediate duration means prices fall when interest rates rise and vice versa. Its expense ratio is about 0.03%, and it serves as a standard core fixed-income holding.",
+      "expenseRatio": "0.03%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "BND": {
+      "symbol": "BND",
+      "kind": "etf",
+      "oneLiner": "Vanguard's total US bond market fund.",
+      "detail": "BND holds a broad mix of US investment-grade Treasuries, mortgage securities, and corporate bonds, closely resembling AGG in composition and behavior. Its expense ratio is roughly 0.03%. It is a common core bond allocation for long-term portfolios.",
+      "expenseRatio": "0.03%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "TLT": {
+      "symbol": "TLT",
+      "kind": "etf",
+      "oneLiner": "Long-dated US Treasuries, highly sensitive to interest rates.",
+      "detail": "TLT holds Treasury bonds with maturities over twenty years, giving it very long duration and large price swings for small yield changes. It carries essentially no credit risk but substantial rate risk, and often rallies during equity selloffs when investors seek safety. Its expense ratio is about 0.15%.",
+      "expenseRatio": "0.15%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IEF": {
+      "symbol": "IEF",
+      "kind": "etf",
+      "oneLiner": "Intermediate US Treasuries, roughly seven to ten years.",
+      "detail": "IEF holds Treasury notes in the seven-to-ten-year maturity range, offering moderate duration between short-term bills and long bonds. It provides safe-haven characteristics with less rate sensitivity than long-duration funds. Its expense ratio is roughly 0.15%.",
+      "expenseRatio": "0.15%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "SHY": {
+      "symbol": "SHY",
+      "kind": "etf",
+      "oneLiner": "Short-term US Treasuries, one to three years.",
+      "detail": "SHY holds Treasury securities maturing within one to three years, producing minimal price volatility. It functions largely as a cash equivalent whose yield resets quickly as policy rates change. Its expense ratio is about 0.15%.",
+      "expenseRatio": "0.15%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "LQD": {
+      "symbol": "LQD",
+      "kind": "etf",
+      "oneLiner": "Investment-grade corporate bonds.",
+      "detail": "LQD holds US dollar-denominated investment-grade corporate debt, carrying both interest rate risk and modest credit risk. Its yield premium over Treasuries widens during economic stress and narrows in calm markets. Its expense ratio is roughly 0.14%.",
+      "expenseRatio": "0.14%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "HYG": {
+      "symbol": "HYG",
+      "kind": "etf",
+      "oneLiner": "High-yield corporate bonds, a common credit-risk barometer.",
+      "detail": "HYG holds below-investment-grade corporate debt, where default risk rather than interest rates is the dominant driver. Because high-yield spreads widen quickly during downturns, the fund is widely watched as a gauge of credit conditions and correlates more with equities than with Treasuries. Its expense ratio is about 0.49%.",
+      "expenseRatio": "0.49%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "JNK": {
+      "symbol": "JNK",
+      "kind": "etf",
+      "oneLiner": "High-yield corporate bond fund, a peer to HYG.",
+      "detail": "JNK holds high-yield corporate debt with an index methodology slightly different from other junk bond funds, which can shift its credit quality mix. Like all high-yield funds it is sensitive to default expectations and economic growth. Its expense ratio is roughly 0.40%.",
+      "expenseRatio": "0.40%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "TIP": {
+      "symbol": "TIP",
+      "kind": "etf",
+      "oneLiner": "Treasury Inflation-Protected Securities.",
+      "detail": "TIP holds Treasury bonds whose principal adjusts with the consumer price index, providing protection against realized inflation. Its price still moves with real interest rates, so it can lose value when real yields rise even if inflation is elevated. Its expense ratio is about 0.19%.",
+      "expenseRatio": "0.19%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "MUB": {
+      "symbol": "MUB",
+      "kind": "etf",
+      "oneLiner": "Investment-grade municipal bonds with tax-advantaged income.",
+      "detail": "MUB holds US municipal bonds whose interest is generally exempt from federal income tax, making its after-tax yield more attractive to higher-bracket investors than the headline number suggests. Credit risk varies by issuer, though the investment-grade focus limits it. Its expense ratio is roughly 0.07%.",
+      "expenseRatio": "0.07%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VCIT": {
+      "symbol": "VCIT",
+      "kind": "etf",
+      "oneLiner": "Intermediate-term investment-grade corporate bonds.",
+      "detail": "VCIT holds corporate bonds with maturities generally between five and ten years, balancing yield against duration risk. It offers more income than Treasuries with moderate credit exposure. Its expense ratio is about 0.04%.",
+      "expenseRatio": "0.04%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "EFA": {
+      "symbol": "EFA",
+      "kind": "etf",
+      "oneLiner": "Developed international equities outside the US and Canada.",
+      "detail": "EFA tracks large- and mid-cap stocks across developed Europe, Australasia, and the Far East. Returns depend on both local market performance and currency movements, since the fund is unhedged against dollar strength. Its expense ratio is roughly 0.33%.",
+      "expenseRatio": "0.33%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VEA": {
+      "symbol": "VEA",
+      "kind": "etf",
+      "oneLiner": "Low-cost developed international markets fund.",
+      "detail": "VEA covers developed markets outside the US, including Canada and extending further into small-caps than some peers. Its expense ratio near 0.05% makes it among the cheapest international options. Currency exposure is unhedged.",
+      "expenseRatio": "0.05%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IEFA": {
+      "symbol": "IEFA",
+      "kind": "etf",
+      "oneLiner": "Broad developed international equities excluding North America.",
+      "detail": "IEFA holds developed-market equities outside the US and Canada across large, mid, and small capitalizations, a wider net than older international funds. Its expense ratio is about 0.07%. Like most international funds it carries unhedged currency risk.",
+      "expenseRatio": "0.07%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "EEM": {
+      "symbol": "EEM",
+      "kind": "etf",
+      "oneLiner": "Emerging market equities, the established trading vehicle.",
+      "detail": "EEM tracks large- and mid-cap stocks across emerging economies, with heavy Asian concentration. Its expense ratio of roughly 0.70% is high relative to newer competitors, but deep liquidity keeps it popular for tactical trading. Emerging market returns are strongly affected by the dollar and global risk appetite.",
+      "expenseRatio": "0.70%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VWO": {
+      "symbol": "VWO",
+      "kind": "etf",
+      "oneLiner": "Low-cost emerging markets equity fund.",
+      "detail": "VWO holds emerging market equities extending into small-caps, at an expense ratio near 0.08%. Its index treatment of certain markets such as South Korea has historically differed from competitors, producing modest composition differences. It is generally used as a long-term holding rather than a trading vehicle.",
+      "expenseRatio": "0.08%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "IEMG": {
+      "symbol": "IEMG",
+      "kind": "etf",
+      "oneLiner": "Broad emerging markets including small-cap exposure.",
+      "detail": "IEMG covers emerging market equities across large, mid, and small capitalizations, offering wider coverage than older emerging market funds at a much lower cost. Its expense ratio is roughly 0.09%. Asian markets dominate its country weighting.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "FXI": {
+      "symbol": "FXI",
+      "kind": "etf",
+      "oneLiner": "Large-cap Chinese companies listed in Hong Kong.",
+      "detail": "FXI holds a concentrated basket of the largest Chinese companies trading in Hong Kong, historically weighted toward financials and state-linked enterprises. It is heavily influenced by Chinese regulatory policy and stimulus announcements. Its expense ratio is about 0.74%.",
+      "expenseRatio": "0.74%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "MCHI": {
+      "symbol": "MCHI",
+      "kind": "etf",
+      "oneLiner": "Broad Chinese equity market across share classes.",
+      "detail": "MCHI holds a wider range of Chinese companies than concentrated large-cap funds, spanning multiple share classes and listing venues. Its heavier technology and consumer weighting distinguishes it from financial-heavy alternatives. Its expense ratio is roughly 0.59%.",
+      "expenseRatio": "0.59%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "EWJ": {
+      "symbol": "EWJ",
+      "kind": "etf",
+      "oneLiner": "Japanese equity market, unhedged to the yen.",
+      "detail": "EWJ tracks large- and mid-cap Japanese stocks with substantial industrial, automotive, and technology exposure. Because it is unhedged, yen weakness reduces dollar returns even when Japanese shares rise, a dynamic that has dominated results in some periods. Its expense ratio is about 0.50%.",
+      "expenseRatio": "0.50%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "VGK": {
+      "symbol": "VGK",
+      "kind": "etf",
+      "oneLiner": "European developed market equities at low cost.",
+      "detail": "VGK holds stocks across developed Europe including both eurozone and non-eurozone markets such as the UK and Switzerland. Its sector mix skews toward financials, health care, and industrials relative to the US market. Its expense ratio is near 0.09%.",
+      "expenseRatio": "0.09%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "UFO": {
+      "symbol": "UFO",
+      "kind": "etf",
+      "oneLiner": "Space industry: satellites, launch, and orbital services.",
+      "detail": "UFO holds companies deriving revenue from space-related activity including satellite operations, launch services, and ground equipment. The theme overlaps heavily with aerospace and defense, and many constituents are small with limited profitability. Its expense ratio is roughly 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ARKK": {
+      "symbol": "ARKK",
+      "kind": "etf",
+      "oneLiner": "Actively managed disruptive innovation fund, highly volatile.",
+      "detail": "ARKK is actively managed around themes its manager considers disruptive, including genomics, automation, fintech, and next-generation internet. The portfolio is concentrated in a few dozen often unprofitable growth companies, producing extreme drawdowns and rallies that bear little resemblance to broad indexes. Its expense ratio is about 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ARKW": {
+      "symbol": "ARKW",
+      "kind": "etf",
+      "oneLiner": "Actively managed next-generation internet and cloud fund.",
+      "detail": "ARKW focuses on internet-centric innovation including cloud computing, digital payments, and at times crypto-linked exposure. It shares management philosophy and considerable overlap with its sibling innovation funds, so it is not a diversifier against them. Its expense ratio is roughly 0.82%.",
+      "expenseRatio": "0.82%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "BLOK": {
+      "symbol": "BLOK",
+      "kind": "etf",
+      "oneLiner": "Actively managed blockchain and digital asset companies.",
+      "detail": "BLOK holds companies developing or profiting from blockchain technology, including exchanges, miners, and enterprise infrastructure providers. It provides equity exposure to the crypto ecosystem rather than direct token ownership, so it tracks digital asset prices imperfectly. Its expense ratio is about 0.71%.",
+      "expenseRatio": "0.71%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "BITO": {
+      "symbol": "BITO",
+      "kind": "etf",
+      "oneLiner": "Bitcoin futures fund, not a spot bitcoin holder.",
+      "detail": "BITO gains bitcoin exposure through cash-settled futures contracts that must be rolled as they expire, rather than holding the asset directly. Contango in the futures curve can cause meaningful drag versus spot bitcoin over extended holding periods. Its expense ratio is roughly 0.95%.",
+      "expenseRatio": "0.95%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "HERO": {
+      "symbol": "HERO",
+      "kind": "etf",
+      "oneLiner": "Video game developers, publishers, and esports firms.",
+      "detail": "HERO holds global gaming companies including developers, publishers, streaming platforms, and hardware makers, with significant Asian exposure. Its revenue drivers are game release cycles, in-game spending, and esports monetization. Its expense ratio is about 0.50%.",
+      "expenseRatio": "0.50%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "ESPO": {
+      "symbol": "ESPO",
+      "kind": "etf",
+      "oneLiner": "Video gaming and esports, concentrated in larger firms.",
+      "detail": "ESPO holds a compact portfolio of companies generating most revenue from video games and esports, tilted toward established publishers and chipmakers serving gaming. Its concentration means individual company results move the fund noticeably. Its expense ratio is roughly 0.55%.",
+      "expenseRatio": "0.55%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "AGNG": {
+      "symbol": "AGNG",
+      "kind": "etf",
+      "oneLiner": "Companies serving the aging global population.",
+      "detail": "AGNG holds firms positioned to benefit from demographic aging, spanning medical devices, pharmaceuticals, senior living, and related services. The theme is demographic rather than cyclical, though most holdings sit within health care and behave accordingly. Its expense ratio is about 0.50%.",
+      "expenseRatio": "0.50%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "PIO": {
+      "symbol": "PIO",
+      "kind": "etf",
+      "oneLiner": "Global water resources and treatment companies.",
+      "detail": "PIO holds international and US companies focused on water conservation, purification, and infrastructure, selected through a rules-based model. Its global mandate gives it more non-US exposure than domestically focused water funds. Its expense ratio is roughly 0.75%.",
+      "expenseRatio": "0.75%",
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "GERN": {
+      "symbol": "GERN",
+      "kind": "stock",
+      "oneLiner": "Clinical-stage biotechnology company focused on blood cancer therapies.",
+      "detail": "Geron is a biotechnology company developing telomerase-targeted treatments for hematologic malignancies. As a clinical- and early-commercial-stage biotech, its valuation depends heavily on trial results, regulatory decisions, and its ability to fund operations. Note that this ticker appears in the thematic ETF category list in etf_categories.json, which looks like a data-entry error since it is an individual stock rather than a fund.",
+      "expenseRatio": null,
+      "source": "curated",
+      "added": "2026-08-10"
+    },
+    "AWK": {
+      "symbol": "AWK",
+      "kind": "stock",
+      "oneLiner": "Largest publicly traded water and wastewater utility company in the United States.",
+      "detail": "The company provides regulated water and wastewater services to millions of customers across multiple states. It generates the majority of its revenue from regulated utility operations, which are subject to tariff rates set by state commissions. Revenue growth is primarily driven by capital investments in infrastructure upgrades and strategic acquisitions of municipal systems.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "EME": {
+      "symbol": "EME",
+      "kind": "stock",
+      "oneLiner": "Provider of mechanical and electrical construction, industrial, and facilities services.",
+      "detail": "The company specializes in complex systems for commercial, industrial, utility, and institutional clients. Its operations span electrical transmission, mechanical systems, fire protection, and energy infrastructure installations. Revenue is driven by construction project backlogs, facility maintenance contracts, and demand for energy-efficient building retrofits.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "FIX": {
+      "symbol": "FIX",
+      "kind": "stock",
+      "oneLiner": "Provider of mechanical, electrical, and plumbing installation and maintenance services.",
+      "detail": "The company primarily serves commercial, industrial, and institutional customers across the United States. It specializes in heating, ventilation, air conditioning, electrical, and piping systems. Revenue is generated through new construction installations, system replacements, and recurring maintenance and service contracts.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "J": {
+      "symbol": "J",
+      "kind": "stock",
+      "oneLiner": "Global provider of professional, technical, and construction consulting services.",
+      "detail": "The company delivers engineering, design, architectural, and project management solutions to government and private sector clients. It operates across sectors including water, transportation, environmental cleanup, and advanced technology facilities. Revenue is driven by long-term government contracts, infrastructure spending, and corporate capital expenditure programs.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "PWR": {
+      "symbol": "PWR",
+      "kind": "stock",
+      "oneLiner": "Specialty contractor providing infrastructure solutions for utility and energy industries.",
+      "detail": "The company designs, installs, and maintains network infrastructure for the electric power, renewable energy, and pipeline industries. Its services support grid modernization, renewable integration, and communication network deployments. Revenue is driven by capital spending from major utility companies and large-scale energy transition projects.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "ADP": {
+      "symbol": "ADP",
+      "kind": "stock",
+      "oneLiner": "Global provider of cloud-based human capital management and payroll solutions.",
+      "detail": "The company offers comprehensive payroll, HR, talent management, benefits administration, and time and attendance solutions. It serves businesses of all sizes, from small startups to multinational corporations. Revenue is generated through recurring software-as-a-service subscriptions, professional employer organization services, and interest earned on client funds held in trust.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "AEE": {
+      "symbol": "AEE",
+      "kind": "stock",
+      "oneLiner": "Public utility holding company serving electric and gas customers in Illinois and Missouri.",
+      "detail": "The company operates rate-regulated electric transmission and distribution systems as well as natural gas distribution networks. It serves residential, commercial, and industrial customers across its midwestern service territories. Revenue is primarily driven by regulated rates, infrastructure investment recovery, and regional energy demand.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "AEP": {
+      "symbol": "AEP",
+      "kind": "stock",
+      "oneLiner": "One of the largest regulated electric utility companies in the United States.",
+      "detail": "The company owns and operates a massive electricity transmission and distribution network serving customers across eleven states. It generates electricity from a diverse mix of coal, natural gas, nuclear, and renewable energy sources. Revenue is determined by regulated rates set by state and federal commissions, driven by capital investments in grid modernization.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "APA": {
+      "symbol": "APA",
+      "kind": "stock",
+      "oneLiner": "APA Corporation is an independent energy company exploring for oil and natural gas.",
+      "detail": "The company operates upstream assets in the United States, Egypt's Western Desert, and the United Kingdom's North Sea. It also holds exploration interests offshore Suriname, where it has made several significant discoveries. Revenue is primarily driven by the production and sale of crude oil, natural gas, and natural gas liquids.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "COP": {
+      "symbol": "COP",
+      "kind": "stock",
+      "oneLiner": "ConocoPhillips is one of the world's largest independent exploration and production firms.",
+      "detail": "The company explores for, produces, transports, and markets crude oil, bitumen, natural gas, liquefied natural gas, and natural gas liquids. Its diverse asset portfolio spans operations in North America, Europe, Asia, and Australia. Financial performance is highly sensitive to global commodity prices and production volumes across these key regions.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "CVX": {
+      "symbol": "CVX",
+      "kind": "stock",
+      "oneLiner": "Chevron is a multinational integrated energy company with global upstream and downstream operations.",
+      "detail": "The firm is involved in every aspect of the oil, natural gas, and geothermal energy industries, including exploration, production, refining, and marketing. It also manufactures and sells petrochemical products, additives, and lubricants worldwide. Revenue is generated through both upstream extraction activities and downstream refining and chemical margins.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "DVN": {
+      "symbol": "DVN",
+      "kind": "stock",
+      "oneLiner": "Devon Energy is an independent energy company focused on onshore oil and gas in the US.",
+      "detail": "The company's operations are concentrated in premier domestic play types, including the Delaware Basin, Eagle Ford, Anadarko Basin, Williston Basin, and Powder River Basin. It focuses on the exploration, development, and production of oil, natural gas, and natural gas liquids. Revenue is driven by the volume of these commodities extracted and prevailing market prices.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "EOG": {
+      "symbol": "EOG",
+      "kind": "stock",
+      "oneLiner": "EOG Resources is a major American oil and natural gas exploration and production company.",
+      "detail": "The company focuses on developing premium, high-return wells across major United States shale basins, including the Delaware Basin and the Eagle Ford. It also maintains selective international exploration and production operations in Trinidad and Tobago. Revenue is primarily generated from the sale of crude oil, natural gas, and natural gas liquids to domestic and international markets.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "EQT": {
+      "symbol": "EQT",
+      "kind": "stock",
+      "oneLiner": "EQT Corporation is the largest producer of natural gas in the United States.",
+      "detail": "The company focuses on natural gas development, production, and gathering in the Appalachian Basin, targeting the Marcellus and Utica shales. It utilizes advanced horizontal drilling technology to extract natural gas and natural gas liquids efficiently. Revenue is predominantly driven by the volume of natural gas produced and regional market pricing.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "EXE": {
+      "symbol": "EXE",
+      "kind": "stock",
+      "oneLiner": "Expand Energy is a major independent producer of natural gas and liquids in the US.",
+      "detail": "Formed through the merger of Chesapeake Energy and Southwestern Energy, the company focuses on natural gas exploration and production. Its core operations are centered in premier domestic shale plays, including the Appalachian Basin and the Haynesville Shale. Revenue is primarily driven by the extraction and sale of natural gas and natural gas liquids to utility and industrial customers.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    },
+    "FANG": {
+      "symbol": "FANG",
+      "kind": "stock",
+      "oneLiner": "Diamondback Energy is an independent oil and gas company operating in the Permian Basin.",
+      "detail": "The company focuses on the acquisition, development, exploration, and exploitation of unconventional, onshore oil and natural gas reserves in West Texas. Its operations are primarily targeted at the Spraberry and Wolfcamp formations of the Midland and Delaware Basins. Revenue is generated through the production and sale of crude oil, natural gas, and natural gas liquids.",
+      "expenseRatio": null,
+      "source": "gemini",
+      "added": "2026-08-10"
+    }
+  }
+}

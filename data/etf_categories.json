@@ -1,0 +1,70 @@
+{
+  "broad_market": {
+    "themes": ["broad market", "s&p 500", "total market", "large cap"],
+    "tickers": ["SPY", "IVV", "VOO", "VTI", "QQQ", "IWM", "DIA", "MDY"]
+  },
+  "technology": {
+    "themes": ["technology", "software", "semiconductors", "artificial intelligence", "cybersecurity", "cloud computing"],
+    "tickers": ["XLK", "VGT", "SMH", "SOXX", "IGV", "WCLD", "HACK", "CIBR", "BOTZ", "IRBO", "AIQ", "ROBO"]
+  },
+  "healthcare": {
+    "themes": ["healthcare", "biotech", "pharmaceuticals", "medical devices"],
+    "tickers": ["XLV", "VHT", "IBB", "XBI", "IHI", "PJP", "ARKG"]
+  },
+  "financials": {
+    "themes": ["financials", "banks", "insurance", "fintech", "payments"],
+    "tickers": ["XLF", "VFH", "KRE", "KBE", "IAI", "FINX", "IPAY"]
+  },
+  "energy": {
+    "themes": ["energy", "oil", "gas", "oil services", "uranium", "nuclear"],
+    "tickers": ["XLE", "VDE", "XOP", "OIH", "URA", "NLR", "ICLN"]
+  },
+  "utilities": {
+    "themes": ["utilities", "electric utilities", "water utilities", "clean water"],
+    "tickers": ["XLU", "VPU", "PUI", "CGW", "FIW", "PHO", "AQWA"]
+  },
+  "industrials": {
+    "themes": ["industrials", "aerospace", "defense", "transportation", "infrastructure"],
+    "tickers": ["XLI", "VIS", "ITA", "XAR", "IYT", "PAVE", "IFRA"]
+  },
+  "consumer_discretionary": {
+    "themes": ["consumer discretionary", "retail", "e-commerce", "autos", "travel", "leisure"],
+    "tickers": ["XLY", "VCR", "XRT", "IBUY", "DRIV", "PEJ", "AWAY"]
+  },
+  "consumer_staples": {
+    "themes": ["consumer staples", "food", "beverage", "household products"],
+    "tickers": ["XLP", "VDC", "PBJ", "IYK"]
+  },
+  "materials": {
+    "themes": ["materials", "mining", "chemicals", "lithium", "copper", "steel"],
+    "tickers": ["XLB", "VAW", "PICK", "LIT", "COPX", "REMX", "SLX"]
+  },
+  "real_estate": {
+    "themes": ["real estate", "reits", "housing", "mortgage"],
+    "tickers": ["XLRE", "VNQ", "IYR", "SCHH", "REM", "MBB"]
+  },
+  "communication_services": {
+    "themes": ["communication services", "media", "telecom", "streaming", "social media"],
+    "tickers": ["XLC", "VOX", "FCOM", "SOCL", "NERD"]
+  },
+  "clean_energy": {
+    "themes": ["clean energy", "alternative energy", "solar", "wind", "renewable energy", "ev", "electric vehicles", "battery"],
+    "tickers": ["ICLN", "TAN", "FAN", "QCLN", "PBW", "LIT", "BATT", "DRIV", "IDRV"]
+  },
+  "commodities": {
+    "themes": ["commodities", "gold", "silver", "oil futures", "agriculture", "natural gas"],
+    "tickers": ["GLD", "IAU", "SLV", "USO", "UNG", "DBA", "DBC", "PDBC", "GDX", "GDXJ"]
+  },
+  "bonds": {
+    "themes": ["bonds", "treasuries", "fixed income", "corporate bonds", "high yield", "tips", "municipal bonds"],
+    "tickers": ["AGG", "BND", "TLT", "IEF", "SHY", "LQD", "HYG", "JNK", "TIP", "MUB", "VCIT"]
+  },
+  "international": {
+    "themes": ["international", "emerging markets", "europe", "china", "japan", "developed markets"],
+    "tickers": ["EFA", "VEA", "IEFA", "EEM", "VWO", "IEMG", "FXI", "MCHI", "EWJ", "VGK"]
+  },
+  "thematic": {
+    "themes": ["space", "cannabis", "gaming", "metaverse", "blockchain", "crypto", "genomics", "aging", "water scarcity"],
+    "tickers": ["UFO", "ARKK", "ARKW", "BLOK", "BITO", "HERO", "ESPO", "GERN", "AGNG", "PIO"]
+  }
+}
