@@ -9,10 +9,12 @@ out
 build
 dist
 
-# Env
+# Env — catch every suffix (incl. editor backups like .env.local.bak),
+# then re-include the committed template. Negation must stay last.
 .env
-.env.local
-.env*.local
+.env.*
+*.env
+!.env.example
 
 # Debug / OS
 npm-debug.log*
