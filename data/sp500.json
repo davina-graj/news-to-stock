@@ -1963,7 +1963,7 @@
   },
   {
     "Symbol": "MSCI",
-    "Security": "MSCI Inc.",
+    "Security": "MSCI",
     "GICS Sector": "Financials",
     "GICS Sub-Industry": "Financial Exchanges & Data"
   },
@@ -2083,7 +2083,7 @@
   },
   {
     "Symbol": "ORLY",
-    "Security": "O\u2019Reilly Automotive",
+    "Security": "O'Reilly Automotive",
     "GICS Sector": "Consumer Discretionary",
     "GICS Sub-Industry": "Automotive Retail"
   },
@@ -2365,7 +2365,7 @@
   },
   {
     "Symbol": "RMD",
-    "Security": "ResMed",
+    "Security": "ResMed|",
     "GICS Sector": "Health Care",
     "GICS Sub-Industry": "Health Care Equipment"
   },
