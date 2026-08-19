@@ -1044,12 +1044,6 @@
     "GICS Sub-Industry": "Data Center REITs"
   },
   {
-    "Symbol": "EQR",
-    "Security": "Equity Residential",
-    "GICS Sector": "Real Estate",
-    "GICS Sub-Industry": "Multi-Family Residential REITs"
-  },
-  {
     "Symbol": "ERIE",
     "Security": "Erie Indemnity",
     "GICS Sector": "Financials",
@@ -2322,6 +2316,12 @@
     "GICS Sub-Industry": "Investment Banking & Brokerage"
   },
   {
+    "Symbol": "RDDT",
+    "Security": "Reddit",
+    "GICS Sector": "Communication Services",
+    "GICS Sub-Industry": "Interactive Media & Services"
+  },
+  {
     "Symbol": "RTX",
     "Security": "RTX Corporation",
     "GICS Sector": "Industrials",
@@ -2854,6 +2854,12 @@
     "Security": "Vistra Corp.",
     "GICS Sector": "Utilities",
     "GICS Sub-Industry": "Electric Utilities"
+  },
+  {
+    "Symbol": "VMRK",
+    "Security": "Vivmark Residential",
+    "GICS Sector": "Real Estate",
+    "GICS Sub-Industry": "Multi-Family Residential REITs"
   },
   {
     "Symbol": "VMC",
