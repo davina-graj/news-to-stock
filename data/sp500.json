@@ -402,6 +402,12 @@
     "GICS Sub-Industry": "Transaction & Payment Processing Services"
   },
   {
+    "Symbol": "BE",
+    "Security": "Bloom Energy",
+    "GICS Sector": "Industrials",
+    "GICS Sub-Industry": "Electrical Components & Equipment"
+  },
+  {
     "Symbol": "BNY",
     "Security": "BNY Mellon",
     "GICS Sector": "Financials",
@@ -454,12 +460,6 @@
     "Security": "Brown\u2013Forman",
     "GICS Sector": "Consumer Staples",
     "GICS Sub-Industry": "Distillers & Vintners"
-  },
-  {
-    "Symbol": "BLDR",
-    "Security": "Builders FirstSource",
-    "GICS Sector": "Industrials",
-    "GICS Sub-Industry": "Building Products"
   },
   {
     "Symbol": "BG",
@@ -1074,6 +1074,12 @@
     "GICS Sub-Industry": "Electric Utilities"
   },
   {
+    "Symbol": "P",
+    "Security": "Everpure",
+    "GICS Sector": "Information Technology",
+    "GICS Sub-Industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
     "Symbol": "ES",
     "Security": "Eversource Energy",
     "GICS Sector": "Utilities",
@@ -1480,6 +1486,12 @@
     "Security": "Illinois Tool Works",
     "GICS Sector": "Industrials",
     "GICS Sub-Industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "Symbol": "ILMN",
+    "Security": "Illumina, Inc.",
+    "GICS Sector": "Health Care",
+    "GICS Sub-Industry": "Life Sciences Tools & Services"
   },
   {
     "Symbol": "INCY",
@@ -1900,12 +1912,6 @@
     "Security": "Moderna",
     "GICS Sector": "Health Care",
     "GICS Sub-Industry": "Biotechnology"
-  },
-  {
-    "Symbol": "TAP",
-    "Security": "Molson Coors Beverage Company",
-    "GICS Sector": "Consumer Staples",
-    "GICS Sub-Industry": "Brewers"
   },
   {
     "Symbol": "MDLZ",
@@ -2662,12 +2668,6 @@
     "Security": "TKO Group Holdings",
     "GICS Sector": "Communication Services",
     "GICS Sub-Industry": "Movies & Entertainment"
-  },
-  {
-    "Symbol": "TTD",
-    "Security": "Trade Desk (The)",
-    "GICS Sector": "Communication Services",
-    "GICS Sub-Industry": "Advertising"
   },
   {
     "Symbol": "TSCO",
