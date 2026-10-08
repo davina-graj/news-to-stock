@@ -768,12 +768,6 @@
     "GICS Sub-Industry": "Transaction & Payment Processing Services"
   },
   {
-    "Symbol": "CTVA",
-    "Security": "Corteva",
-    "GICS Sector": "Materials",
-    "GICS Sub-Industry": "Fertilizers & Agricultural Chemicals"
-  },
-  {
     "Symbol": "CSGP",
     "Security": "CoStar Group",
     "GICS Sector": "Real Estate",
@@ -2148,7 +2142,7 @@
     "GICS Sub-Industry": "Systems Software"
   },
   {
-    "Symbol": "PSKY",
+    "Symbol": "SKYD",
     "Security": "Paramount Skydance Corporation",
     "GICS Sector": "Communication Services",
     "GICS Sub-Industry": "Movies & Entertainment"
@@ -2706,6 +2700,12 @@
     "GICS Sub-Industry": "Diversified Banks"
   },
   {
+    "Symbol": "TWLO",
+    "Security": "Twilio",
+    "GICS Sector": "Information Technology",
+    "GICS Sub-Industry": "Systems Software"
+  },
+  {
     "Symbol": "TYL",
     "Security": "Tyler Technologies",
     "GICS Sector": "Information Technology",
@@ -2868,6 +2868,12 @@
     "GICS Sub-Industry": "Construction Materials"
   },
   {
+    "Symbol": "VYLR",
+    "Security": "Vylor",
+    "GICS Sector": "Consumer Staples",
+    "GICS Sub-Industry": "Agricultural Products & Services"
+  },
+  {
     "Symbol": "WRB",
     "Security": "W. R. Berkley Corporation",
     "GICS Sector": "Financials",
@@ -2896,12 +2902,6 @@
     "Security": "Walt Disney Company (The)",
     "GICS Sector": "Communication Services",
     "GICS Sub-Industry": "Movies & Entertainment"
-  },
-  {
-    "Symbol": "WBD",
-    "Security": "Warner Bros. Discovery",
-    "GICS Sector": "Communication Services",
-    "GICS Sub-Industry": "Broadcasting"
   },
   {
     "Symbol": "WM",
