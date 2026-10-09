@@ -2142,12 +2142,6 @@
     "GICS Sub-Industry": "Systems Software"
   },
   {
-    "Symbol": "SKYD",
-    "Security": "Paramount Skydance Corporation",
-    "GICS Sector": "Communication Services",
-    "GICS Sub-Industry": "Movies & Entertainment"
-  },
-  {
     "Symbol": "PH",
     "Security": "Parker Hannifin",
     "GICS Sector": "Industrials",
@@ -2464,6 +2458,12 @@
     "Security": "Simon Property Group",
     "GICS Sector": "Real Estate",
     "GICS Sub-Industry": "Retail REITs"
+  },
+  {
+    "Symbol": "SKYD",
+    "Security": "Skydance Corporation",
+    "GICS Sector": "Communication Services",
+    "GICS Sub-Industry": "Movies & Entertainment"
   },
   {
     "Symbol": "SWKS",
