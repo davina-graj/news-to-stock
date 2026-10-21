@@ -161,6 +161,19 @@ URLs. The nightly refresh commit therefore also triggers a deploy, which is what
 publishes each day's prices. Changing an environment variable needs a redeploy
 to take effect.
 
+### Optional: price service on Render (free)
+
+`render.yaml` is a Blueprint for the FastAPI service, pinned to the free plan
+(no payment method required). In Render, choose **New → Blueprint**, point it at
+this repo, then set `PRICE_API_URL` on Vercel to the resulting
+`https://<name>.onrender.com`.
+
+Treat the live refetch as best-effort on free tiers. Render spins the service
+down after 15 minutes idle and takes about a minute to wake, and `yfinance`
+fetches symbols serially, so requests often exceed `PRICE_API_TIMEOUT_MS`. When
+that happens the analysis still succeeds with cached prices and says so in the
+UI. The path only triggers at all when an article is newer than the cache.
+
 ## Environment variables
 
 | Variable | Where | Purpose |
@@ -171,6 +184,7 @@ to take effect.
 | `GEMINI_MAX_RPM` | frontend | Self-imposed requests/minute cap (default 8) |
 | `GEMINI_MAX_RPD` | frontend | Self-imposed requests/day cap (default 150) |
 | `PRICE_API_URL` | frontend | FastAPI base URL for live refetch |
+| `PRICE_API_TIMEOUT_MS` | frontend | Live price timeout before falling back to cache (default 6000) |
 | `DATA_CDN_BASE` | frontend | Fallback URL prefix for JSON data; unused when the files are on disk |
 | `CORS_ORIGINS` | backend | Comma-separated allowed origins |
 

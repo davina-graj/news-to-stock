@@ -16,6 +16,14 @@ export type TickerSeries = {
   periodPctChange: number | null;
 };
 
+/**
+ * Must stay well under the serverless function limit of the host (10s on
+ * Vercel Hobby). A free-tier price service cold-starts in roughly a minute, so
+ * an unbounded wait would fail the whole analysis instead of letting the caller
+ * fall back to cached prices.
+ */
+const TIMEOUT_MS = Number(process.env.PRICE_API_TIMEOUT_MS ?? 6000);
+
 export async function fetchLivePrices(input: {
   tickers: string[];
   range: string;
@@ -33,6 +41,7 @@ export async function fetchLivePrices(input: {
       range: input.range === "1yr" ? "1y" : input.range,
     }),
     cache: "no-store",
+    signal: AbortSignal.timeout(TIMEOUT_MS),
   });
 
   if (!res.ok) {

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: newstostock-prices
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      # Set to the deployed frontend origin. Only browsers need this; the Next
+      # route calls this service server-side, where CORS does not apply.
+      - key: CORS_ORIGINS
+        sync: false
