@@ -137,6 +137,30 @@ Caveat: the usage counters are per-instance (stored in the OS temp directory), s
 
 `.github/workflows/refresh-data.yml` runs at 05:00 UTC and on `workflow_dispatch`. It refreshes `sp500.json` + `etf_prices_cache.json` and commits them back to the repo.
 
+## Deploying to Vercel (free Hobby tier)
+
+GitHub Pages cannot host this app: `app/api/analyze/route.ts` needs a server
+runtime, the libs import Node built-ins (`fs`, `dns`, `net`), and a static build
+would have to ship `GEMINI_API_KEY` to the browser.
+
+1. Import the repo at vercel.com and set **Root Directory** to `frontend`.
+   Vercel detects Next.js and turns the route handler into a Node function.
+2. Add `GEMINI_API_KEY` (and any cap overrides) as Environment Variables. Never
+   prefix them with `NEXT_PUBLIC_`, which would inline them into client JS.
+3. Deploy. `PRICE_API_URL` and `DATA_CDN_BASE` are optional — without a hosted
+   FastAPI service the live refetch path falls back to cached prices and reports
+   that in the UI.
+
+The data JSONs live outside `frontend/` and are opened through paths built at
+runtime, which the file tracer cannot follow, so `next.config.js` sets
+`outputFileTracingRoot` plus `outputFileTracingIncludes` to ship them with the
+function. Without that, every load would fall through to `DATA_CDN_BASE`.
+
+Pushes to `base` redeploy production automatically; other branches get preview
+URLs. The nightly refresh commit therefore also triggers a deploy, which is what
+publishes each day's prices. Changing an environment variable needs a redeploy
+to take effect.
+
 ## Environment variables
 
 | Variable | Where | Purpose |
@@ -147,7 +171,7 @@ Caveat: the usage counters are per-instance (stored in the OS temp directory), s
 | `GEMINI_MAX_RPM` | frontend | Self-imposed requests/minute cap (default 8) |
 | `GEMINI_MAX_RPD` | frontend | Self-imposed requests/day cap (default 150) |
 | `PRICE_API_URL` | frontend | FastAPI base URL for live refetch |
-| `DATA_CDN_BASE` | frontend | Optional raw GitHub URL prefix for JSON data |
+| `DATA_CDN_BASE` | frontend | Fallback URL prefix for JSON data; unused when the files are on disk |
 | `CORS_ORIGINS` | backend | Comma-separated allowed origins |
 
 ## Known limitations
@@ -158,6 +182,13 @@ Caveat: the usage counters are per-instance (stored in the OS temp directory), s
 - `yfinance` is unofficial; nightly batch pulls may skip individual symbols.
 - GitHub Actions cron can run a few minutes late; the badge shows actual `last_updated`, not the schedule.
 - Render/Railway free-tier cold starts add latency only on the live refetch path.
+- On serverless hosts the filesystem is read-only, so Gemini-written ticker
+  descriptions cannot be appended to `data/ticker_descriptions.json`. Analysis
+  still succeeds (the text is returned for that request), but the library only
+  grows when the app runs somewhere writable.
+- The Gemini usage counter is stored in the OS temp dir, so each serverless
+  instance keeps its own tally and the effective ceiling scales with instance
+  count. The per-request model allowlist and truncation still apply.
 - Wikipedia occasionally rate-limits scrapers; the S&P refresh script sends a User-Agent.
 
 ## License
