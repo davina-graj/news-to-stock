@@ -17,10 +17,9 @@ export type TickerSeries = {
 };
 
 /**
- * Must stay well under the serverless function limit of the host (10s on
- * Vercel Hobby). A free-tier price service cold-starts in roughly a minute, so
- * an unbounded wait would fail the whole analysis instead of letting the caller
- * fall back to cached prices.
+ * Must stay under the route's maxDuration (60s). A free-tier price service
+ * cold-starts in roughly a minute, so an unbounded wait would stall or fail the
+ * whole analysis instead of letting the caller fall back to cached prices.
  */
 const TIMEOUT_MS = Number(process.env.PRICE_API_TIMEOUT_MS ?? 6000);
 

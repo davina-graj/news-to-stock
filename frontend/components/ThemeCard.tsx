@@ -67,8 +67,8 @@ export default function ThemeCard({
           )}
         {dateSource === "none" && (
           <>
-            No publish date found — cached prices will be used. Add the article
-            date above for a live price check.
+            No publish date found. Add the article date above to pin it, or
+            choose how prices are loaded below.
           </>
         )}
       </p>

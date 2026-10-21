@@ -5,7 +5,9 @@ import ArticleInput, {
   type ArticleInputValues,
 } from "@/components/ArticleInput";
 import ThemeCard from "@/components/ThemeCard";
-import LastUpdatedBadge from "@/components/LastUpdatedBadge";
+import LastUpdatedBadge, {
+  type RefreshChoice,
+} from "@/components/LastUpdatedBadge";
 import PerformanceChart, {
   type ChartTicker,
 } from "@/components/PerformanceChart";
@@ -32,6 +34,8 @@ type AnalyzeResponse = {
   };
   cacheLastUpdated?: string;
   fetchedLive?: boolean;
+  hasArticleDate?: boolean;
+  canRequestRefresh?: boolean;
   priceNote?: string | null;
   tickers?: ChartTicker[];
   usage?: {
@@ -47,8 +51,13 @@ export default function HomePage() {
   const [error, setError] = useState<string | null>(null);
   const [needsPaste, setNeedsPaste] = useState(false);
   const [result, setResult] = useState<AnalyzeResponse | null>(null);
+  const [lastValues, setLastValues] = useState<ArticleInputValues | null>(null);
+  const [refreshChoice, setRefreshChoice] = useState<RefreshChoice>("cached");
 
-  async function handleSubmit(values: ArticleInputValues) {
+  async function runAnalysis(
+    values: ArticleInputValues,
+    forceLiveRefresh = false
+  ) {
     setLoading(true);
     setError(null);
     try {
@@ -60,6 +69,7 @@ export default function HomePage() {
           articleText: values.articleText || null,
           range: values.range,
           articleDateTime: values.articleDateTime || null,
+          forceLiveRefresh,
         }),
       });
       const data = (await res.json()) as AnalyzeResponse;
@@ -77,6 +87,19 @@ export default function HomePage() {
     } finally {
       setLoading(false);
     }
+  }
+
+  async function handleSubmit(values: ArticleInputValues) {
+    setLastValues(values);
+    setRefreshChoice("cached");
+    await runAnalysis(values, false);
+  }
+
+  // Re-runs the analysis because prices are resolved alongside the extraction.
+  async function handleRefreshChoiceChange(choice: RefreshChoice) {
+    if (!lastValues) return;
+    setRefreshChoice(choice);
+    await runAnalysis(lastValues, choice === "live");
   }
 
   return (
@@ -118,6 +141,11 @@ export default function HomePage() {
                 fetchedLive={Boolean(result.fetchedLive)}
                 cacheLastUpdated={result.cacheLastUpdated}
                 priceNote={result.priceNote}
+                hasArticleDate={Boolean(result.hasArticleDate)}
+                canRequestRefresh={Boolean(result.canRequestRefresh)}
+                refreshChoice={refreshChoice}
+                onRefreshChoiceChange={handleRefreshChoiceChange}
+                busy={loading}
               />
             )}
             {result.tickers && result.tickers.length > 0 && (

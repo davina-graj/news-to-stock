@@ -27,6 +27,11 @@ type AnalyzeBody = {
   range?: string;
   /** Optional manual override — ISO date or datetime */
   articleDateTime?: string | null;
+  /**
+   * Opt-in live refresh. Only honoured when the article exposes no date: with a
+   * date, freshness is decided by comparing it against the cache instead.
+   */
+  forceLiveRefresh?: boolean;
 };
 
 const ALLOWED_RANGES = new Set(["1mo", "3mo", "6mo", "1yr", "1y"]);
@@ -180,7 +185,12 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const liveNeeded = needsLiveRefetch(effectiveDate, priceCache.last_updated);
+    const hasArticleDate = effectiveDate != null;
+    const liveServiceConfigured = Boolean(process.env.PRICE_API_URL?.trim());
+    const forceLiveRefresh = body.forceLiveRefresh === true;
+    const liveNeeded = hasArticleDate
+      ? needsLiveRefetch(effectiveDate, priceCache.last_updated)
+      : forceLiveRefresh && liveServiceConfigured;
     let usedLive = false;
     let priceNote: string | null = null;
     let series: TickerSeries[] = [];
@@ -206,8 +216,9 @@ export async function POST(req: NextRequest) {
       } catch (err) {
         console.error("Live refetch failed; falling back to cache", err);
         usedLive = false;
-        priceNote =
-          "This article is newer than the price cache, but the live price service could not be reached — showing cached prices instead.";
+        priceNote = hasArticleDate
+          ? "This article is newer than the price cache, but the live price service could not be reached — showing cached prices instead."
+          : "The live price service could not be reached — showing cached prices instead.";
       }
     }
 
@@ -263,6 +274,9 @@ export async function POST(req: NextRequest) {
       range,
       cacheLastUpdated: priceCache.last_updated,
       fetchedLive: usedLive,
+      hasArticleDate,
+      /** The UI offers a manual refresh only when freshness cannot be inferred. */
+      canRequestRefresh: !hasArticleDate && liveServiceConfigured,
       priceNote,
       tickers: tickersWithInfo,
       usage: usageSnapshot(),
