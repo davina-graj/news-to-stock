@@ -2274,10 +2274,10 @@
     "GICS Sub-Industry": "Homebuilding"
   },
   {
-    "Symbol": "PWR",
-    "Security": "Quanta Services",
-    "GICS Sector": "Industrials",
-    "GICS Sub-Industry": "Construction & Engineering"
+    "Symbol": "Q",
+    "Security": "Qnity Electronics",
+    "GICS Sector": "Information Technology",
+    "GICS Sub-Industry": "Semiconductor Materials & Equipment"
   },
   {
     "Symbol": "QCOM",
@@ -2286,16 +2286,16 @@
     "GICS Sub-Industry": "Semiconductors"
   },
   {
+    "Symbol": "PWR",
+    "Security": "Quanta Services",
+    "GICS Sector": "Industrials",
+    "GICS Sub-Industry": "Construction & Engineering"
+  },
+  {
     "Symbol": "DGX",
     "Security": "Quest Diagnostics",
     "GICS Sector": "Health Care",
     "GICS Sub-Industry": "Health Care Services"
-  },
-  {
-    "Symbol": "Q",
-    "Security": "Qnity Electronics",
-    "GICS Sector": "Information Technology",
-    "GICS Sub-Industry": "Semiconductor Materials & Equipment"
   },
   {
     "Symbol": "RL",
@@ -2314,12 +2314,6 @@
     "Security": "Reddit",
     "GICS Sector": "Communication Services",
     "GICS Sub-Industry": "Interactive Media & Services"
-  },
-  {
-    "Symbol": "RTX",
-    "Security": "RTX Corporation",
-    "GICS Sector": "Industrials",
-    "GICS Sub-Industry": "Aerospace & Defense"
   },
   {
     "Symbol": "O",
@@ -2400,6 +2394,12 @@
     "GICS Sub-Industry": "Hotels, Resorts & Cruise Lines"
   },
   {
+    "Symbol": "RTX",
+    "Security": "RTX Corporation",
+    "GICS Sector": "Industrials",
+    "GICS Sub-Industry": "Aerospace & Defense"
+  },
+  {
     "Symbol": "SPGI",
     "Security": "S&P Global",
     "GICS Sector": "Financials",
@@ -2461,7 +2461,7 @@
   },
   {
     "Symbol": "SKYD",
-    "Security": "Skydance Corporation",
+    "Security": "Skydance",
     "GICS Sector": "Communication Services",
     "GICS Sub-Industry": "Movies & Entertainment"
   },
