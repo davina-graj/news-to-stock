@@ -1614,12 +1614,6 @@
     "GICS Sub-Industry": "Diversified Banks"
   },
   {
-    "Symbol": "KVUE",
-    "Security": "Kenvue",
-    "GICS Sector": "Consumer Staples",
-    "GICS Sub-Industry": "Personal Care Products"
-  },
-  {
     "Symbol": "KDP",
     "Security": "Keurig Dr Pepper",
     "GICS Sector": "Consumer Staples",
@@ -2080,6 +2074,12 @@
     "Security": "Occidental Petroleum",
     "GICS Sector": "Energy",
     "GICS Sub-Industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "Symbol": "OKTA",
+    "Security": "Okta, Inc.",
+    "GICS Sector": "Information Technology",
+    "GICS Sub-Industry": "Application Software"
   },
   {
     "Symbol": "ODFL",
