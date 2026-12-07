@@ -42,12 +42,6 @@
     "GICS Sub-Industry": "Semiconductors"
   },
   {
-    "Symbol": "AES",
-    "Security": "AES Corporation",
-    "GICS Sector": "Utilities",
-    "GICS Sub-Industry": "Independent Power Producers & Energy Traders"
-  },
-  {
     "Symbol": "AFL",
     "Security": "Aflac",
     "GICS Sector": "Financials",
@@ -370,12 +364,6 @@
     "Security": "Best Buy",
     "GICS Sector": "Consumer Discretionary",
     "GICS Sub-Industry": "Computer & Electronics Retail"
-  },
-  {
-    "Symbol": "TECH",
-    "Security": "Bio-Techne",
-    "GICS Sector": "Health Care",
-    "GICS Sub-Industry": "Life Sciences Tools & Services"
   },
   {
     "Symbol": "BIIB",
@@ -2364,6 +2352,12 @@
     "GICS Sub-Industry": "Investment Banking & Brokerage"
   },
   {
+    "Symbol": "RKT",
+    "Security": "Rocket Companies",
+    "GICS Sector": "Financials",
+    "GICS Sub-Industry": "Commercial & Residential Mortgage Finance"
+  },
+  {
     "Symbol": "ROK",
     "Security": "Rockwell Automation",
     "GICS Sector": "Industrials",
@@ -2446,6 +2440,12 @@
     "Security": "ServiceNow",
     "GICS Sector": "Information Technology",
     "GICS Sub-Industry": "Systems Software"
+  },
+  {
+    "Symbol": "SN",
+    "Security": "SharkNinja",
+    "GICS Sector": "Consumer Discretionary",
+    "GICS Sub-Industry": "Household Appliances"
   },
   {
     "Symbol": "SHW",
