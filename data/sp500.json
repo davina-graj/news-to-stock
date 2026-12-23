@@ -78,12 +78,6 @@
     "GICS Sub-Industry": "Specialty Chemicals"
   },
   {
-    "Symbol": "ARE",
-    "Security": "Alexandria Real Estate Equities",
-    "GICS Sector": "Real Estate",
-    "GICS Sub-Industry": "Office REITs"
-  },
-  {
     "Symbol": "ALGN",
     "Security": "Align Technology",
     "GICS Sector": "Health Care",
@@ -580,6 +574,12 @@
     "Security": "Charter Communications",
     "GICS Sector": "Communication Services",
     "GICS Sub-Industry": "Cable & Satellite"
+  },
+  {
+    "Symbol": "LNG",
+    "Security": "Cheniere Energy",
+    "GICS Sector": "Energy",
+    "GICS Sub-Industry": "Oil & Gas Storage & Transportation"
   },
   {
     "Symbol": "CVX",
@@ -1920,12 +1920,6 @@
     "GICS Sub-Industry": "Investment Banking & Brokerage"
   },
   {
-    "Symbol": "MOS",
-    "Security": "Mosaic Company (The)",
-    "GICS Sector": "Materials",
-    "GICS Sub-Industry": "Fertilizers & Agricultural Chemicals"
-  },
-  {
     "Symbol": "MSI",
     "Security": "Motorola Solutions",
     "GICS Sector": "Information Technology",
@@ -2362,6 +2356,12 @@
     "Security": "Rockwell Automation",
     "GICS Sector": "Industrials",
     "GICS Sub-Industry": "Electrical Components & Equipment"
+  },
+  {
+    "Symbol": "ROIV",
+    "Security": "Roivant Sciences",
+    "GICS Sector": "Health Care",
+    "GICS Sub-Industry": "Biotechnology"
   },
   {
     "Symbol": "ROL",
