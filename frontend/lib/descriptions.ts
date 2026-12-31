@@ -1,4 +1,4 @@
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { GoogleGenAI } from "@google/genai";
 import { loadDataJson, writeDataJson } from "@/lib/data";
 import { isGeminiEnabled, resolveFreeTierModel } from "@/lib/gemini";
 import { reserveGeminiCall } from "@/lib/usageGuard";
@@ -121,16 +121,7 @@ async function generateWithGemini(
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) return [];
 
-  const genAI = new GoogleGenerativeAI(apiKey);
-  const model = genAI.getGenerativeModel({
-    model: resolveFreeTierModel(),
-    generationConfig: {
-      temperature: 0.3,
-      responseMimeType: "application/json",
-      maxOutputTokens: 4096,
-      thinkingConfig: { thinkingBudget: 0 },
-    } as never,
-  });
+  const ai = new GoogleGenAI({ apiKey });
 
   const roster = missing
     .map((m) => {
@@ -160,10 +151,19 @@ Rules:
 - expenseRatio: a string like "0.35%" for ETFs when you are confident; null for stocks or when unsure. Never invent a number.
 - Write neutrally. No investment advice, no price predictions.`;
 
-  const result = await model.generateContent(prompt);
-  const text = result.response.text();
+  const result = await ai.models.generateContent({
+    model: resolveFreeTierModel(),
+    contents: prompt,
+    config: {
+      temperature: 0.3,
+      responseMimeType: "application/json",
+      maxOutputTokens: 4096,
+      thinkingConfig: { thinkingBudget: 0 },
+    },
+  });
+  const text = result.text ?? "";
   if (!text.trim()) {
-    const reason = result.response.candidates?.[0]?.finishReason ?? "unknown";
+    const reason = result.candidates?.[0]?.finishReason ?? "unknown";
     throw new Error(`Gemini returned no text (finishReason: ${reason})`);
   }
 

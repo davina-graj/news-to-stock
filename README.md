@@ -2,6 +2,8 @@
 
 Paste a news article link → extract themes with Gemini → map to S&P 500 & ETFs → chart historical performance.
 
+> **Disclaimer.** NewsToStock is an educational project, not financial advice. Theme-to-ticker matches are produced by an LLM and keyword rules, can be wrong, and are not recommendations to buy or sell any security. Past performance shown in the charts does not predict future results.
+
 ## Article input
 
 The primary input is a **URL**. The server fetches the page, strips navigation and boilerplate, extracts the article body, and reads the publish date from the page's own metadata.
@@ -156,7 +158,7 @@ runtime, which the file tracer cannot follow, so `next.config.js` sets
 `outputFileTracingRoot` plus `outputFileTracingIncludes` to ship them with the
 function. Without that, every load would fall through to `DATA_CDN_BASE`.
 
-Pushes to `base` redeploy production automatically; other branches get preview
+Pushes to `main` redeploy production automatically; other branches get preview
 URLs. The nightly refresh commit therefore also triggers a deploy, which is what
 publishes each day's prices. Changing an environment variable needs a redeploy
 to take effect.
@@ -205,6 +207,15 @@ UI. The path only triggers at all when an article is newer than the cache.
   count. The per-request model allowlist and truncation still apply.
 - Wikipedia occasionally rate-limits scrapers; the S&P refresh script sends a User-Agent.
 
-## License
+## Data sources and disclaimer
 
-MIT
+This project is for educational and demonstration purposes only. Nothing it shows is investment, financial, legal, or tax advice, and no output should be relied on to make investment decisions.
+
+| Data | Source | Notes |
+|---|---|---|
+| Daily closing prices (`data/etf_prices_cache.json`) | Yahoo Finance, via the unofficial [`yfinance`](https://github.com/ranaroussi/yfinance) library | Not affiliated with or endorsed by Yahoo. Data is provided as-is for personal, non-commercial use and is subject to [Yahoo's terms](https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html). It may be delayed, incomplete, or inaccurate. |
+| S&P 500 constituents and GICS classifications (`data/sp500.json`) | [Wikipedia: List of S&P 500 companies](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies) | Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Membership can lag official index changes. |
+| Theme extraction and ticker descriptions | Google Gemini API | Model output can be incorrect or out of date. |
+| ETF categories, themes, and curated descriptions (`data/etf_categories.json`, `data/ticker_descriptions.json`) | Hand-written for this project | Expense ratios are point-in-time reference figures and may have changed. |
+
+"S&P 500" is a trademark of S&P Dow Jones Indices LLC, and GICS is a trademark of MSCI and S&P. This project is not affiliated with, sponsored by, or endorsed by any of them, by Yahoo, or by the issuers of any ETF or security shown. Verify all figures with an official source before acting on them.

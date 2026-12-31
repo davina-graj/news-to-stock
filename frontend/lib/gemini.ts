@@ -1,4 +1,4 @@
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { GoogleGenAI } from "@google/genai";
 
 export type ThemeExtraction = {
   primary_theme: string;
@@ -88,18 +88,7 @@ export async function extractThemes(input: {
   }
 
   const modelName = resolveFreeTierModel();
-  const genAI = new GoogleGenerativeAI(apiKey);
-  const model = genAI.getGenerativeModel({
-    model: modelName,
-    generationConfig: {
-      temperature: 0.2,
-      responseMimeType: "application/json",
-      maxOutputTokens: MAX_OUTPUT_TOKENS,
-      // Not in this SDK's types yet; the field is forwarded to the REST API and
-      // ignored by models that predate thinking budgets.
-      thinkingConfig: { thinkingBudget: 0 },
-    } as never,
-  });
+  const ai = new GoogleGenAI({ apiKey });
 
   const subList = input.subIndustries.slice(0, 200).join(", ");
   const prompt = `You analyze news articles for equity market theme mapping.
@@ -126,10 +115,19 @@ Article:
 ${input.articleText.slice(0, MAX_ARTICLE_CHARS)}
 """`;
 
-  const result = await model.generateContent(prompt);
-  const text = result.response.text();
+  const result = await ai.models.generateContent({
+    model: modelName,
+    contents: prompt,
+    config: {
+      temperature: 0.2,
+      responseMimeType: "application/json",
+      maxOutputTokens: MAX_OUTPUT_TOKENS,
+      thinkingConfig: { thinkingBudget: 0 },
+    },
+  });
+  const text = result.text ?? "";
   if (!text.trim()) {
-    const finishReason = result.response.candidates?.[0]?.finishReason ?? "unknown";
+    const finishReason = result.candidates?.[0]?.finishReason ?? "unknown";
     throw new Error(`Gemini returned no text (finishReason: ${finishReason})`);
   }
   const parsed = extractJson(text) as Record<string, unknown>;
