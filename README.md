@@ -1,5 +1,5 @@
 # NewsToStock
-
+https://news-to-stock.vercel.app/
 Paste a news article link → extract themes with Gemini → map to S&P 500 & ETFs → chart historical performance.
 
 > **Disclaimer.** NewsToStock is an educational project, not financial advice. Theme-to-ticker matches are produced by an LLM and keyword rules, can be wrong, and are not recommendations to buy or sell any security. Past performance shown in the charts does not predict future results.
