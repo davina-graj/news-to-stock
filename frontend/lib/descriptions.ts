@@ -115,6 +115,9 @@ function parseJsonArray(text: string): unknown[] {
   return Array.isArray(parsed) ? parsed : [];
 }
 
+/** See THEME_TIMEOUT_MS in gemini.ts: both calls must fit inside maxDuration. */
+const DESCRIPTION_TIMEOUT_MS = 15_000;
+
 async function generateWithGemini(
   missing: TickerMeta[]
 ): Promise<TickerDescription[]> {
@@ -159,6 +162,7 @@ Rules:
       responseMimeType: "application/json",
       maxOutputTokens: 4096,
       thinkingConfig: { thinkingBudget: 0 },
+      httpOptions: { timeout: DESCRIPTION_TIMEOUT_MS },
     },
   });
   const text = result.text ?? "";

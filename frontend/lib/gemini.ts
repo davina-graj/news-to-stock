@@ -61,6 +61,15 @@ const MAX_ARTICLE_CHARS = 12_000;
  */
 const MAX_OUTPUT_TOKENS = 2048;
 
+/**
+ * The SDK sets no request timeout, and when Gemini is overloaded it can hold a
+ * request open until the route hits its 60s maxDuration, which kills the
+ * function before the offline fallback runs. Abort first instead. Together with
+ * DESCRIPTION_TIMEOUT_MS in descriptions.ts this leaves room under 60s for
+ * fetching the article.
+ */
+export const THEME_TIMEOUT_MS = 20_000;
+
 export function resolveFreeTierModel(): string {
   const requested = process.env.GEMINI_MODEL?.trim();
   if (!requested) return DEFAULT_MODEL;
@@ -123,6 +132,7 @@ ${input.articleText.slice(0, MAX_ARTICLE_CHARS)}
       responseMimeType: "application/json",
       maxOutputTokens: MAX_OUTPUT_TOKENS,
       thinkingConfig: { thinkingBudget: 0 },
+      httpOptions: { timeout: THEME_TIMEOUT_MS },
     },
   });
   const text = result.text ?? "";
